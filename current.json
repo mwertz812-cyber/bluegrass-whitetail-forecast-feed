@@ -1,7 +1,7 @@
 {
   "schema_version": "1.5.0",
-  "generated_at": "2026-12-12T08:55:25.153080+00:00",
-  "valid_until": "2026-12-12T09:00:00+00:00",
+  "generated_at": "2026-12-12T09:47:45.683797+00:00",
+  "valid_until": "2026-12-12T17:30:00+00:00",
   "data_status": {
     "county_weather": {
       "local_count": 120,
@@ -10,7 +10,7 @@
     "weather": "current",
     "barometric_pressure": "current",
     "harvest": "current",
-    "harvest_retrieved_at": "2026-12-12T08:55:25.153501+00:00",
+    "harvest_retrieved_at": "2026-12-12T09:47:45.684500+00:00",
     "harvest_statewide_total": 147828,
     "harvest_comparison_date": "2026-12-11",
     "mast": "current-season-survey",
@@ -180,12 +180,12 @@
         "temperature_trend": "Steady",
         "temperature_change_f": -2.0,
         "barometric_trend": "Steady",
-        "pressure_change_inhg": -0.0,
+        "pressure_change_inhg": 0.0,
         "pressure_adjustment": 0.0,
         "pressure_station": "KPAH",
-        "pressure_observed_at": "2026-12-12T08:05:00+00:00",
+        "pressure_observed_at": "2026-12-12T09:25:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
-        "pressure_history_hours": 5.2,
+        "pressure_history_hours": 5.6,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "best_window": "Saturday Morning",
@@ -214,7 +214,7 @@
       "periods": [
         {
           "name": "Overnight",
-          "start_time": "2026-12-12T01:00:00-06:00",
+          "start_time": "2026-12-12T02:00:00-06:00",
           "is_daytime": false,
           "temperature_f": 38.3,
           "wind_mph": 8.3,
@@ -413,12 +413,12 @@
         "temperature_trend": "Steady",
         "temperature_change_f": 0.7,
         "barometric_trend": "Steady",
-        "pressure_change_inhg": 0.02,
+        "pressure_change_inhg": 0.01,
         "pressure_adjustment": 0.0,
         "pressure_station": "KEVV",
-        "pressure_observed_at": "2026-12-12T08:45:00+00:00",
+        "pressure_observed_at": "2026-12-12T09:25:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
-        "pressure_history_hours": 5.8,
+        "pressure_history_hours": 5.6,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "best_window": "Sunday Morning",
@@ -646,12 +646,12 @@
         "temperature_trend": "Steady",
         "temperature_change_f": 2.0,
         "barometric_trend": "Steady",
-        "pressure_change_inhg": 0.03,
+        "pressure_change_inhg": 0.02,
         "pressure_adjustment": 0.0,
         "pressure_station": "KLOU",
-        "pressure_observed_at": "2026-12-12T08:45:00+00:00",
+        "pressure_observed_at": "2026-12-12T09:25:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
-        "pressure_history_hours": 5.9,
+        "pressure_history_hours": 5.6,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "best_window": "Saturday Morning",
@@ -680,7 +680,7 @@
       "periods": [
         {
           "name": "Overnight",
-          "start_time": "2026-12-12T02:00:00-05:00",
+          "start_time": "2026-12-12T01:00:00-05:00",
           "is_daytime": false,
           "temperature_f": 33.7,
           "wind_mph": 6.3,
@@ -879,10 +879,10 @@
         "temperature_trend": "Steady",
         "temperature_change_f": 4.0,
         "barometric_trend": "Steady",
-        "pressure_change_inhg": 0.04,
+        "pressure_change_inhg": 0.03,
         "pressure_adjustment": 0.0,
         "pressure_station": "KFGX",
-        "pressure_observed_at": "2026-12-12T08:15:00+00:00",
+        "pressure_observed_at": "2026-12-12T09:15:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
         "pressure_history_hours": 6.0,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
@@ -913,7 +913,7 @@
       "periods": [
         {
           "name": "Overnight",
-          "start_time": "2026-12-12T03:00:00-05:00",
+          "start_time": "2026-12-12T01:00:00-05:00",
           "is_daytime": false,
           "temperature_f": 26.0,
           "wind_mph": 2.7,
@@ -1146,7 +1146,7 @@
       "periods": [
         {
           "name": "Overnight",
-          "start_time": "2026-12-12T03:00:00-05:00",
+          "start_time": "2026-12-12T02:00:00-05:00",
           "is_daytime": false,
           "temperature_f": 27.3,
           "wind_mph": 3.3,
@@ -1288,25 +1288,15 @@
         "temperature_trend": "Steady",
         "temperature_change_f": 4.5,
         "barometric_trend": "Steady",
-        "pressure_change_inhg": 0.01,
+        "pressure_change_inhg": 0.04,
         "pressure_adjustment": 0.0,
-        "pressure_station": "KAAS",
-        "pressure_observed_at": "2026-12-12T06:15:00+00:00",
+        "pressure_station": "KEKQ",
+        "pressure_observed_at": "2026-12-12T08:56:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
         "pressure_history_hours": 6.0,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 03:00 AM",
-          "start_time": "2026-12-12T03:00:00-06:00",
-          "is_daytime": false,
-          "temperature_f": 34.0,
-          "wind_mph": 5.0,
-          "wind_direction": "SE",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
         {
           "name": "Sat 04:00 AM",
           "start_time": "2026-12-12T04:00:00-06:00",
@@ -1376,6 +1366,16 @@
           "wind_direction": "S",
           "precipitation_probability": 0.0,
           "short_forecast": "Mostly Sunny"
+        },
+        {
+          "name": "Sat 11:00 AM",
+          "start_time": "2026-12-12T11:00:00-06:00",
+          "is_daytime": true,
+          "temperature_f": 54.0,
+          "wind_mph": 9.0,
+          "wind_direction": "S",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Partly Sunny"
         }
       ],
       "weather_location": {
@@ -1518,22 +1518,12 @@
         "pressure_change_inhg": 0.03,
         "pressure_adjustment": 0.0,
         "pressure_station": "KBWG",
-        "pressure_observed_at": "2026-12-12T08:45:00+00:00",
+        "pressure_observed_at": "2026-12-12T09:25:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
-        "pressure_history_hours": 5.9,
+        "pressure_history_hours": 5.6,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 03:00 AM",
-          "start_time": "2026-12-12T03:00:00-06:00",
-          "is_daytime": false,
-          "temperature_f": 38.0,
-          "wind_mph": 7.0,
-          "wind_direction": "S",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
         {
           "name": "Sat 04:00 AM",
           "start_time": "2026-12-12T04:00:00-06:00",
@@ -1599,6 +1589,16 @@
           "start_time": "2026-12-12T10:00:00-06:00",
           "is_daytime": true,
           "temperature_f": 48.0,
+          "wind_mph": 12.0,
+          "wind_direction": "S",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Partly Sunny"
+        },
+        {
+          "name": "Sat 11:00 AM",
+          "start_time": "2026-12-12T11:00:00-06:00",
+          "is_daytime": true,
+          "temperature_f": 51.0,
           "wind_mph": 12.0,
           "wind_direction": "S",
           "precipitation_probability": 0.0,
@@ -1745,22 +1745,12 @@
         "pressure_change_inhg": 0.03,
         "pressure_adjustment": 0.0,
         "pressure_station": "KLEX",
-        "pressure_observed_at": "2026-12-12T08:45:00+00:00",
+        "pressure_observed_at": "2026-12-12T09:25:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
-        "pressure_history_hours": 5.8,
+        "pressure_history_hours": 5.6,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 04:00 AM",
-          "start_time": "2026-12-12T04:00:00-05:00",
-          "is_daytime": false,
-          "temperature_f": 35.0,
-          "wind_mph": 6.0,
-          "wind_direction": "S",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
         {
           "name": "Sat 05:00 AM",
           "start_time": "2026-12-12T05:00:00-05:00",
@@ -1830,6 +1820,16 @@
           "wind_direction": "S",
           "precipitation_probability": 0.0,
           "short_forecast": "Mostly Sunny"
+        },
+        {
+          "name": "Sat 12:00 PM",
+          "start_time": "2026-12-12T12:00:00-05:00",
+          "is_daytime": true,
+          "temperature_f": 54.0,
+          "wind_mph": 12.0,
+          "wind_direction": "S",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Partly Sunny"
         }
       ],
       "weather_location": {
@@ -1969,25 +1969,15 @@
         "temperature_trend": "Steady",
         "temperature_change_f": -3.3,
         "barometric_trend": "Steady",
-        "pressure_change_inhg": -0.0,
+        "pressure_change_inhg": 0.0,
         "pressure_adjustment": 0.0,
         "pressure_station": "KPAH",
-        "pressure_observed_at": "2026-12-12T08:05:00+00:00",
+        "pressure_observed_at": "2026-12-12T09:25:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
-        "pressure_history_hours": 5.2,
+        "pressure_history_hours": 5.6,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 03:00 AM",
-          "start_time": "2026-12-12T03:00:00-06:00",
-          "is_daytime": false,
-          "temperature_f": 43.0,
-          "wind_mph": 9.0,
-          "wind_direction": "S",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
         {
           "name": "Sat 04:00 AM",
           "start_time": "2026-12-12T04:00:00-06:00",
@@ -2056,6 +2046,16 @@
           "wind_mph": 16.0,
           "wind_direction": "S",
           "precipitation_probability": 3.0,
+          "short_forecast": "Mostly Cloudy"
+        },
+        {
+          "name": "Sat 11:00 AM",
+          "start_time": "2026-12-12T11:00:00-06:00",
+          "is_daytime": true,
+          "temperature_f": 53.0,
+          "wind_mph": 16.0,
+          "wind_direction": "S",
+          "precipitation_probability": 4.0,
           "short_forecast": "Mostly Cloudy"
         }
       ],
@@ -2206,16 +2206,6 @@
       },
       "periods": [
         {
-          "name": "Sat 03:00 AM",
-          "start_time": "2026-12-12T03:00:00-06:00",
-          "is_daytime": false,
-          "temperature_f": 35.0,
-          "wind_mph": 5.0,
-          "wind_direction": "S",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
-        {
           "name": "Sat 04:00 AM",
           "start_time": "2026-12-12T04:00:00-06:00",
           "is_daytime": false,
@@ -2284,6 +2274,16 @@
           "wind_direction": "S",
           "precipitation_probability": 0.0,
           "short_forecast": "Mostly Sunny"
+        },
+        {
+          "name": "Sat 11:00 AM",
+          "start_time": "2026-12-12T11:00:00-06:00",
+          "is_daytime": true,
+          "temperature_f": 51.0,
+          "wind_mph": 10.0,
+          "wind_direction": "S",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Partly Sunny"
         }
       ],
       "weather_location": {
@@ -2426,22 +2426,12 @@
         "pressure_change_inhg": 0.04,
         "pressure_adjustment": 0.0,
         "pressure_station": "KIOB",
-        "pressure_observed_at": "2026-12-12T08:15:00+00:00",
+        "pressure_observed_at": "2026-12-12T09:15:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
         "pressure_history_hours": 6.0,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 04:00 AM",
-          "start_time": "2026-12-12T04:00:00-05:00",
-          "is_daytime": false,
-          "temperature_f": 28.0,
-          "wind_mph": 2.0,
-          "wind_direction": "S",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
         {
           "name": "Sat 05:00 AM",
           "start_time": "2026-12-12T05:00:00-05:00",
@@ -2508,6 +2498,16 @@
           "is_daytime": true,
           "temperature_f": 47.0,
           "wind_mph": 6.0,
+          "wind_direction": "SSW",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Sunny"
+        },
+        {
+          "name": "Sat 12:00 PM",
+          "start_time": "2026-12-12T12:00:00-05:00",
+          "is_daytime": true,
+          "temperature_f": 52.0,
+          "wind_mph": 7.0,
           "wind_direction": "SSW",
           "precipitation_probability": 0.0,
           "short_forecast": "Sunny"
@@ -2660,16 +2660,6 @@
       },
       "periods": [
         {
-          "name": "Sat 04:00 AM",
-          "start_time": "2026-12-12T04:00:00-05:00",
-          "is_daytime": false,
-          "temperature_f": 24.0,
-          "wind_mph": 1.0,
-          "wind_direction": "SE",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Patchy Fog"
-        },
-        {
           "name": "Sat 05:00 AM",
           "start_time": "2026-12-12T05:00:00-05:00",
           "is_daytime": false,
@@ -2738,6 +2728,16 @@
           "wind_direction": "S",
           "precipitation_probability": 0.0,
           "short_forecast": "Sunny"
+        },
+        {
+          "name": "Sat 12:00 PM",
+          "start_time": "2026-12-12T12:00:00-05:00",
+          "is_daytime": true,
+          "temperature_f": 47.0,
+          "wind_mph": 5.0,
+          "wind_direction": "S",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Partly Sunny"
         }
       ],
       "weather_location": {
@@ -2867,25 +2867,15 @@
         "temperature_trend": "Steady",
         "temperature_change_f": 2.7,
         "barometric_trend": "Steady",
-        "pressure_change_inhg": 0.02,
+        "pressure_change_inhg": 0.01,
         "pressure_adjustment": 0.0,
         "pressure_station": "KCVG",
-        "pressure_observed_at": "2026-12-12T08:45:00+00:00",
+        "pressure_observed_at": "2026-12-12T09:25:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
-        "pressure_history_hours": 5.9,
+        "pressure_history_hours": 5.6,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 04:00 AM",
-          "start_time": "2026-12-12T04:00:00-05:00",
-          "is_daytime": false,
-          "temperature_f": 34.0,
-          "wind_mph": 7.0,
-          "wind_direction": "S",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
         {
           "name": "Sat 05:00 AM",
           "start_time": "2026-12-12T05:00:00-05:00",
@@ -2955,6 +2945,16 @@
           "wind_direction": "S",
           "precipitation_probability": 0.0,
           "short_forecast": "Sunny"
+        },
+        {
+          "name": "Sat 12:00 PM",
+          "start_time": "2026-12-12T12:00:00-05:00",
+          "is_daytime": true,
+          "temperature_f": 51.0,
+          "wind_mph": 12.0,
+          "wind_direction": "S",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Mostly Sunny"
         }
       ],
       "weather_location": {
@@ -3094,25 +3094,15 @@
         "temperature_trend": "Steady",
         "temperature_change_f": 4.0,
         "barometric_trend": "Steady",
-        "pressure_change_inhg": 0.04,
+        "pressure_change_inhg": 0.03,
         "pressure_adjustment": 0.0,
         "pressure_station": "K27K",
-        "pressure_observed_at": "2026-12-12T08:15:00+00:00",
+        "pressure_observed_at": "2026-12-12T09:15:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
-        "pressure_history_hours": 5.7,
+        "pressure_history_hours": 6.0,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 04:00 AM",
-          "start_time": "2026-12-12T04:00:00-05:00",
-          "is_daytime": false,
-          "temperature_f": 33.0,
-          "wind_mph": 5.0,
-          "wind_direction": "S",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
         {
           "name": "Sat 05:00 AM",
           "start_time": "2026-12-12T05:00:00-05:00",
@@ -3182,6 +3172,16 @@
           "wind_direction": "S",
           "precipitation_probability": 0.0,
           "short_forecast": "Sunny"
+        },
+        {
+          "name": "Sat 12:00 PM",
+          "start_time": "2026-12-12T12:00:00-05:00",
+          "is_daytime": true,
+          "temperature_f": 52.0,
+          "wind_mph": 10.0,
+          "wind_direction": "S",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Mostly Sunny"
         }
       ],
       "weather_location": {
@@ -3321,25 +3321,15 @@
         "temperature_trend": "Steady",
         "temperature_change_f": 4.3,
         "barometric_trend": "Steady",
-        "pressure_change_inhg": 0.06,
+        "pressure_change_inhg": 0.04,
         "pressure_adjustment": 0.0,
         "pressure_station": "KHTS",
-        "pressure_observed_at": "2026-12-12T08:45:00+00:00",
+        "pressure_observed_at": "2026-12-12T09:25:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
-        "pressure_history_hours": 5.9,
+        "pressure_history_hours": 5.6,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 04:00 AM",
-          "start_time": "2026-12-12T04:00:00-05:00",
-          "is_daytime": false,
-          "temperature_f": 27.0,
-          "wind_mph": 3.0,
-          "wind_direction": "S",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
         {
           "name": "Sat 05:00 AM",
           "start_time": "2026-12-12T05:00:00-05:00",
@@ -3406,6 +3396,16 @@
           "is_daytime": true,
           "temperature_f": 44.0,
           "wind_mph": 5.0,
+          "wind_direction": "S",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Sunny"
+        },
+        {
+          "name": "Sat 12:00 PM",
+          "start_time": "2026-12-12T12:00:00-05:00",
+          "is_daytime": true,
+          "temperature_f": 51.0,
+          "wind_mph": 6.0,
           "wind_direction": "S",
           "precipitation_probability": 0.0,
           "short_forecast": "Sunny"
@@ -3553,16 +3553,6 @@
       },
       "periods": [
         {
-          "name": "Sat 04:00 AM",
-          "start_time": "2026-12-12T04:00:00-05:00",
-          "is_daytime": false,
-          "temperature_f": 36.0,
-          "wind_mph": 8.0,
-          "wind_direction": "S",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
-        {
           "name": "Sat 05:00 AM",
           "start_time": "2026-12-12T05:00:00-05:00",
           "is_daytime": false,
@@ -3631,6 +3621,16 @@
           "wind_direction": "S",
           "precipitation_probability": 0.0,
           "short_forecast": "Mostly Sunny"
+        },
+        {
+          "name": "Sat 12:00 PM",
+          "start_time": "2026-12-12T12:00:00-05:00",
+          "is_daytime": true,
+          "temperature_f": 53.0,
+          "wind_mph": 12.0,
+          "wind_direction": "S",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Partly Sunny"
         }
       ],
       "weather_location": {
@@ -3770,25 +3770,15 @@
         "temperature_trend": "Steady",
         "temperature_change_f": 3.3,
         "barometric_trend": "Steady",
-        "pressure_change_inhg": 0.04,
+        "pressure_change_inhg": 0.03,
         "pressure_adjustment": 0.0,
         "pressure_station": "KFGX",
-        "pressure_observed_at": "2026-12-12T08:15:00+00:00",
+        "pressure_observed_at": "2026-12-12T09:15:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
         "pressure_history_hours": 6.0,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 04:00 AM",
-          "start_time": "2026-12-12T04:00:00-05:00",
-          "is_daytime": false,
-          "temperature_f": 33.0,
-          "wind_mph": 6.0,
-          "wind_direction": "S",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
         {
           "name": "Sat 05:00 AM",
           "start_time": "2026-12-12T05:00:00-05:00",
@@ -3855,6 +3845,16 @@
           "is_daytime": true,
           "temperature_f": 47.0,
           "wind_mph": 10.0,
+          "wind_direction": "S",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Sunny"
+        },
+        {
+          "name": "Sat 12:00 PM",
+          "start_time": "2026-12-12T12:00:00-05:00",
+          "is_daytime": true,
+          "temperature_f": 51.0,
+          "wind_mph": 12.0,
           "wind_direction": "S",
           "precipitation_probability": 0.0,
           "short_forecast": "Sunny"
@@ -3997,25 +3997,15 @@
         "temperature_trend": "Steady",
         "temperature_change_f": 3.5,
         "barometric_trend": "Steady",
-        "pressure_change_inhg": 0.05,
+        "pressure_change_inhg": 0.04,
         "pressure_adjustment": 0.0,
         "pressure_station": "KJKL",
-        "pressure_observed_at": "2026-12-12T08:45:00+00:00",
+        "pressure_observed_at": "2026-12-12T09:25:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
-        "pressure_history_hours": 5.9,
+        "pressure_history_hours": 5.6,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 04:00 AM",
-          "start_time": "2026-12-12T04:00:00-05:00",
-          "is_daytime": false,
-          "temperature_f": 25.0,
-          "wind_mph": 2.0,
-          "wind_direction": "SE",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Patchy Fog"
-        },
         {
           "name": "Sat 05:00 AM",
           "start_time": "2026-12-12T05:00:00-05:00",
@@ -4082,6 +4072,16 @@
           "is_daytime": true,
           "temperature_f": 45.0,
           "wind_mph": 2.0,
+          "wind_direction": "S",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Sunny"
+        },
+        {
+          "name": "Sat 12:00 PM",
+          "start_time": "2026-12-12T12:00:00-05:00",
+          "is_daytime": true,
+          "temperature_f": 51.0,
+          "wind_mph": 3.0,
           "wind_direction": "S",
           "precipitation_probability": 0.0,
           "short_forecast": "Sunny"
@@ -4224,25 +4224,15 @@
         "temperature_trend": "Steady",
         "temperature_change_f": 1.2,
         "barometric_trend": "Steady",
-        "pressure_change_inhg": 0.03,
+        "pressure_change_inhg": 0.02,
         "pressure_adjustment": 0.0,
         "pressure_station": "KKY8",
-        "pressure_observed_at": "2026-12-12T08:15:00+00:00",
+        "pressure_observed_at": "2026-12-12T09:15:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
-        "pressure_history_hours": 5.7,
+        "pressure_history_hours": 6.0,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 03:00 AM",
-          "start_time": "2026-12-12T03:00:00-06:00",
-          "is_daytime": false,
-          "temperature_f": 36.0,
-          "wind_mph": 7.0,
-          "wind_direction": "S",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
         {
           "name": "Sat 04:00 AM",
           "start_time": "2026-12-12T04:00:00-06:00",
@@ -4312,6 +4302,16 @@
           "wind_direction": "S",
           "precipitation_probability": 0.0,
           "short_forecast": "Partly Sunny"
+        },
+        {
+          "name": "Sat 11:00 AM",
+          "start_time": "2026-12-12T11:00:00-06:00",
+          "is_daytime": true,
+          "temperature_f": 50.0,
+          "wind_mph": 12.0,
+          "wind_direction": "S",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Mostly Cloudy"
         }
       ],
       "weather_location": {
@@ -4454,22 +4454,12 @@
         "pressure_change_inhg": 0.02,
         "pressure_adjustment": 0.0,
         "pressure_station": "KSDF",
-        "pressure_observed_at": "2026-12-12T08:05:00+00:00",
+        "pressure_observed_at": "2026-12-12T09:25:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
-        "pressure_history_hours": 5.2,
+        "pressure_history_hours": 5.6,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 04:00 AM",
-          "start_time": "2026-12-12T04:00:00-05:00",
-          "is_daytime": false,
-          "temperature_f": 35.0,
-          "wind_mph": 6.0,
-          "wind_direction": "S",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
         {
           "name": "Sat 05:00 AM",
           "start_time": "2026-12-12T05:00:00-05:00",
@@ -4539,6 +4529,16 @@
           "wind_direction": "S",
           "precipitation_probability": 0.0,
           "short_forecast": "Mostly Sunny"
+        },
+        {
+          "name": "Sat 12:00 PM",
+          "start_time": "2026-12-12T12:00:00-05:00",
+          "is_daytime": true,
+          "temperature_f": 53.0,
+          "wind_mph": 13.0,
+          "wind_direction": "S",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Partly Sunny"
         }
       ],
       "weather_location": {
@@ -4681,22 +4681,12 @@
         "pressure_change_inhg": 0.03,
         "pressure_adjustment": 0.0,
         "pressure_station": "KBWG",
-        "pressure_observed_at": "2026-12-12T08:45:00+00:00",
+        "pressure_observed_at": "2026-12-12T09:25:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
-        "pressure_history_hours": 5.9,
+        "pressure_history_hours": 5.6,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 03:00 AM",
-          "start_time": "2026-12-12T03:00:00-06:00",
-          "is_daytime": false,
-          "temperature_f": 36.0,
-          "wind_mph": 5.0,
-          "wind_direction": "S",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
         {
           "name": "Sat 04:00 AM",
           "start_time": "2026-12-12T04:00:00-06:00",
@@ -4766,6 +4756,16 @@
           "wind_direction": "S",
           "precipitation_probability": 0.0,
           "short_forecast": "Mostly Cloudy"
+        },
+        {
+          "name": "Sat 11:00 AM",
+          "start_time": "2026-12-12T11:00:00-06:00",
+          "is_daytime": true,
+          "temperature_f": 51.0,
+          "wind_mph": 10.0,
+          "wind_direction": "S",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Partly Sunny"
         }
       ],
       "weather_location": {
@@ -4905,25 +4905,15 @@
         "temperature_trend": "Steady",
         "temperature_change_f": 0.2,
         "barometric_trend": "Steady",
-        "pressure_change_inhg": 0.01,
+        "pressure_change_inhg": 0.0,
         "pressure_adjustment": 0.0,
         "pressure_station": "KEHR",
-        "pressure_observed_at": "2026-12-12T08:45:00+00:00",
+        "pressure_observed_at": "2026-12-12T09:25:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
-        "pressure_history_hours": 5.8,
+        "pressure_history_hours": 5.6,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 03:00 AM",
-          "start_time": "2026-12-12T03:00:00-06:00",
-          "is_daytime": false,
-          "temperature_f": 41.0,
-          "wind_mph": 7.0,
-          "wind_direction": "S",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
         {
           "name": "Sat 04:00 AM",
           "start_time": "2026-12-12T04:00:00-06:00",
@@ -4993,6 +4983,16 @@
           "wind_direction": "S",
           "precipitation_probability": 1.0,
           "short_forecast": "Mostly Cloudy"
+        },
+        {
+          "name": "Sat 11:00 AM",
+          "start_time": "2026-12-12T11:00:00-06:00",
+          "is_daytime": true,
+          "temperature_f": 53.0,
+          "wind_mph": 12.0,
+          "wind_direction": "S",
+          "precipitation_probability": 1.0,
+          "short_forecast": "Partly Sunny"
         }
       ],
       "weather_location": {
@@ -5132,25 +5132,15 @@
         "temperature_trend": "Steady",
         "temperature_change_f": 1.0,
         "barometric_trend": "Steady",
-        "pressure_change_inhg": -0.0,
+        "pressure_change_inhg": 0.0,
         "pressure_adjustment": 0.0,
         "pressure_station": "KPAH",
-        "pressure_observed_at": "2026-12-12T08:05:00+00:00",
+        "pressure_observed_at": "2026-12-12T09:25:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
-        "pressure_history_hours": 5.2,
+        "pressure_history_hours": 5.6,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 03:00 AM",
-          "start_time": "2026-12-12T03:00:00-06:00",
-          "is_daytime": false,
-          "temperature_f": 41.0,
-          "wind_mph": 8.0,
-          "wind_direction": "S",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
         {
           "name": "Sat 04:00 AM",
           "start_time": "2026-12-12T04:00:00-06:00",
@@ -5220,6 +5210,16 @@
           "wind_direction": "S",
           "precipitation_probability": 1.0,
           "short_forecast": "Mostly Cloudy"
+        },
+        {
+          "name": "Sat 11:00 AM",
+          "start_time": "2026-12-12T11:00:00-06:00",
+          "is_daytime": true,
+          "temperature_f": 52.0,
+          "wind_mph": 14.0,
+          "wind_direction": "S",
+          "precipitation_probability": 1.0,
+          "short_forecast": "Partly Sunny"
         }
       ],
       "weather_location": {
@@ -5362,22 +5362,12 @@
         "pressure_change_inhg": 0.02,
         "pressure_adjustment": 0.0,
         "pressure_station": "KLUK",
-        "pressure_observed_at": "2026-12-12T08:45:00+00:00",
+        "pressure_observed_at": "2026-12-12T09:15:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
-        "pressure_history_hours": 5.9,
+        "pressure_history_hours": 5.4,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 04:00 AM",
-          "start_time": "2026-12-12T04:00:00-05:00",
-          "is_daytime": false,
-          "temperature_f": 33.0,
-          "wind_mph": 6.0,
-          "wind_direction": "S",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
         {
           "name": "Sat 05:00 AM",
           "start_time": "2026-12-12T05:00:00-05:00",
@@ -5444,6 +5434,16 @@
           "is_daytime": true,
           "temperature_f": 48.0,
           "wind_mph": 10.0,
+          "wind_direction": "S",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Sunny"
+        },
+        {
+          "name": "Sat 12:00 PM",
+          "start_time": "2026-12-12T12:00:00-05:00",
+          "is_daytime": true,
+          "temperature_f": 51.0,
+          "wind_mph": 12.0,
           "wind_direction": "S",
           "precipitation_probability": 0.0,
           "short_forecast": "Sunny"
@@ -5586,25 +5586,15 @@
         "temperature_trend": "Steady",
         "temperature_change_f": -1.8,
         "barometric_trend": "Steady",
-        "pressure_change_inhg": -0.0,
+        "pressure_change_inhg": 0.0,
         "pressure_adjustment": 0.0,
         "pressure_station": "KPAH",
-        "pressure_observed_at": "2026-12-12T08:05:00+00:00",
+        "pressure_observed_at": "2026-12-12T09:25:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
-        "pressure_history_hours": 5.2,
+        "pressure_history_hours": 5.6,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 03:00 AM",
-          "start_time": "2026-12-12T03:00:00-06:00",
-          "is_daytime": false,
-          "temperature_f": 43.0,
-          "wind_mph": 10.0,
-          "wind_direction": "S",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
         {
           "name": "Sat 04:00 AM",
           "start_time": "2026-12-12T04:00:00-06:00",
@@ -5674,6 +5664,16 @@
           "wind_direction": "S",
           "precipitation_probability": 3.0,
           "short_forecast": "Partly Sunny"
+        },
+        {
+          "name": "Sat 11:00 AM",
+          "start_time": "2026-12-12T11:00:00-06:00",
+          "is_daytime": true,
+          "temperature_f": 53.0,
+          "wind_mph": 16.0,
+          "wind_direction": "S",
+          "precipitation_probability": 3.0,
+          "short_forecast": "Mostly Cloudy"
         }
       ],
       "weather_location": {
@@ -5813,25 +5813,15 @@
         "temperature_trend": "Steady",
         "temperature_change_f": 2.5,
         "barometric_trend": "Steady",
-        "pressure_change_inhg": 0.02,
+        "pressure_change_inhg": 0.01,
         "pressure_adjustment": 0.0,
         "pressure_station": "KCVG",
-        "pressure_observed_at": "2026-12-12T08:45:00+00:00",
+        "pressure_observed_at": "2026-12-12T09:25:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
-        "pressure_history_hours": 5.9,
+        "pressure_history_hours": 5.6,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 04:00 AM",
-          "start_time": "2026-12-12T04:00:00-05:00",
-          "is_daytime": false,
-          "temperature_f": 34.0,
-          "wind_mph": 6.0,
-          "wind_direction": "S",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
         {
           "name": "Sat 05:00 AM",
           "start_time": "2026-12-12T05:00:00-05:00",
@@ -5901,6 +5891,16 @@
           "wind_direction": "S",
           "precipitation_probability": 0.0,
           "short_forecast": "Sunny"
+        },
+        {
+          "name": "Sat 12:00 PM",
+          "start_time": "2026-12-12T12:00:00-05:00",
+          "is_daytime": true,
+          "temperature_f": 51.0,
+          "wind_mph": 12.0,
+          "wind_direction": "S",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Mostly Sunny"
         }
       ],
       "weather_location": {
@@ -6040,25 +6040,15 @@
         "temperature_trend": "Steady",
         "temperature_change_f": 4.8,
         "barometric_trend": "Steady",
-        "pressure_change_inhg": 0.05,
+        "pressure_change_inhg": 0.04,
         "pressure_adjustment": 0.0,
         "pressure_station": "KDWU",
-        "pressure_observed_at": "2026-12-12T08:45:00+00:00",
+        "pressure_observed_at": "2026-12-12T09:25:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
-        "pressure_history_hours": 5.8,
+        "pressure_history_hours": 5.6,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 04:00 AM",
-          "start_time": "2026-12-12T04:00:00-05:00",
-          "is_daytime": false,
-          "temperature_f": 28.0,
-          "wind_mph": 3.0,
-          "wind_direction": "S",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
         {
           "name": "Sat 05:00 AM",
           "start_time": "2026-12-12T05:00:00-05:00",
@@ -6125,6 +6115,16 @@
           "is_daytime": true,
           "temperature_f": 45.0,
           "wind_mph": 5.0,
+          "wind_direction": "S",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Sunny"
+        },
+        {
+          "name": "Sat 12:00 PM",
+          "start_time": "2026-12-12T12:00:00-05:00",
+          "is_daytime": true,
+          "temperature_f": 51.0,
+          "wind_mph": 6.0,
           "wind_direction": "S",
           "precipitation_probability": 0.0,
           "short_forecast": "Sunny"
@@ -6277,16 +6277,6 @@
       },
       "periods": [
         {
-          "name": "Sat 04:00 AM",
-          "start_time": "2026-12-12T04:00:00-05:00",
-          "is_daytime": false,
-          "temperature_f": 34.0,
-          "wind_mph": 3.0,
-          "wind_direction": "S",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
-        {
           "name": "Sat 05:00 AM",
           "start_time": "2026-12-12T05:00:00-05:00",
           "is_daytime": false,
@@ -6355,6 +6345,16 @@
           "wind_direction": "S",
           "precipitation_probability": 0.0,
           "short_forecast": "Mostly Sunny"
+        },
+        {
+          "name": "Sat 12:00 PM",
+          "start_time": "2026-12-12T12:00:00-05:00",
+          "is_daytime": true,
+          "temperature_f": 53.0,
+          "wind_mph": 9.0,
+          "wind_direction": "S",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Partly Sunny"
         }
       ],
       "weather_location": {
@@ -6494,25 +6494,15 @@
         "temperature_trend": "Steady",
         "temperature_change_f": 2.2,
         "barometric_trend": "Steady",
-        "pressure_change_inhg": 0.01,
+        "pressure_change_inhg": 0.0,
         "pressure_adjustment": 0.0,
         "pressure_station": "KEHR",
-        "pressure_observed_at": "2026-12-12T08:45:00+00:00",
+        "pressure_observed_at": "2026-12-12T09:25:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
-        "pressure_history_hours": 5.8,
+        "pressure_history_hours": 5.6,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 03:00 AM",
-          "start_time": "2026-12-12T03:00:00-06:00",
-          "is_daytime": false,
-          "temperature_f": 38.0,
-          "wind_mph": 7.0,
-          "wind_direction": "SSE",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
         {
           "name": "Sat 04:00 AM",
           "start_time": "2026-12-12T04:00:00-06:00",
@@ -6582,6 +6572,16 @@
           "wind_direction": "S",
           "precipitation_probability": 0.0,
           "short_forecast": "Partly Sunny"
+        },
+        {
+          "name": "Sat 11:00 AM",
+          "start_time": "2026-12-12T11:00:00-06:00",
+          "is_daytime": true,
+          "temperature_f": 53.0,
+          "wind_mph": 13.0,
+          "wind_direction": "S",
+          "precipitation_probability": 1.0,
+          "short_forecast": "Mostly Cloudy"
         }
       ],
       "weather_location": {
@@ -6724,22 +6724,12 @@
         "pressure_change_inhg": 0.04,
         "pressure_adjustment": 0.0,
         "pressure_station": "KIOB",
-        "pressure_observed_at": "2026-12-12T08:15:00+00:00",
+        "pressure_observed_at": "2026-12-12T09:15:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
         "pressure_history_hours": 6.0,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 04:00 AM",
-          "start_time": "2026-12-12T04:00:00-05:00",
-          "is_daytime": false,
-          "temperature_f": 32.0,
-          "wind_mph": 5.0,
-          "wind_direction": "S",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
         {
           "name": "Sat 05:00 AM",
           "start_time": "2026-12-12T05:00:00-05:00",
@@ -6809,6 +6799,16 @@
           "wind_direction": "S",
           "precipitation_probability": 0.0,
           "short_forecast": "Sunny"
+        },
+        {
+          "name": "Sat 12:00 PM",
+          "start_time": "2026-12-12T12:00:00-05:00",
+          "is_daytime": true,
+          "temperature_f": 52.0,
+          "wind_mph": 8.0,
+          "wind_direction": "S",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Mostly Sunny"
         }
       ],
       "weather_location": {
@@ -6951,22 +6951,12 @@
         "pressure_change_inhg": 0.04,
         "pressure_adjustment": 0.0,
         "pressure_station": "KLOZ",
-        "pressure_observed_at": "2026-12-12T08:45:00+00:00",
+        "pressure_observed_at": "2026-12-12T09:25:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
-        "pressure_history_hours": 5.9,
+        "pressure_history_hours": 5.6,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 04:00 AM",
-          "start_time": "2026-12-12T04:00:00-05:00",
-          "is_daytime": false,
-          "temperature_f": 32.0,
-          "wind_mph": 5.0,
-          "wind_direction": "SSE",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
         {
           "name": "Sat 05:00 AM",
           "start_time": "2026-12-12T05:00:00-05:00",
@@ -7036,6 +7026,16 @@
           "wind_direction": "S",
           "precipitation_probability": 0.0,
           "short_forecast": "Sunny"
+        },
+        {
+          "name": "Sat 12:00 PM",
+          "start_time": "2026-12-12T12:00:00-05:00",
+          "is_daytime": true,
+          "temperature_f": 51.0,
+          "wind_mph": 5.0,
+          "wind_direction": "S",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Mostly Sunny"
         }
       ],
       "weather_location": {
@@ -7178,22 +7178,12 @@
         "pressure_change_inhg": 0.04,
         "pressure_adjustment": 0.0,
         "pressure_station": "KEKQ",
-        "pressure_observed_at": "2026-12-12T07:56:00+00:00",
+        "pressure_observed_at": "2026-12-12T08:56:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
         "pressure_history_hours": 6.0,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 03:00 AM",
-          "start_time": "2026-12-12T03:00:00-06:00",
-          "is_daytime": false,
-          "temperature_f": 38.0,
-          "wind_mph": 8.0,
-          "wind_direction": "S",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
         {
           "name": "Sat 04:00 AM",
           "start_time": "2026-12-12T04:00:00-06:00",
@@ -7260,6 +7250,16 @@
           "is_daytime": true,
           "temperature_f": 51.0,
           "wind_mph": 8.0,
+          "wind_direction": "S",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Partly Sunny"
+        },
+        {
+          "name": "Sat 11:00 AM",
+          "start_time": "2026-12-12T11:00:00-06:00",
+          "is_daytime": true,
+          "temperature_f": 53.0,
+          "wind_mph": 9.0,
           "wind_direction": "S",
           "precipitation_probability": 0.0,
           "short_forecast": "Partly Sunny"
@@ -7402,25 +7402,15 @@
         "temperature_trend": "Steady",
         "temperature_change_f": -1.7,
         "barometric_trend": "Steady",
-        "pressure_change_inhg": 0.01,
+        "pressure_change_inhg": 0.0,
         "pressure_adjustment": 0.0,
         "pressure_station": "KEHR",
-        "pressure_observed_at": "2026-12-12T08:45:00+00:00",
+        "pressure_observed_at": "2026-12-12T09:25:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
-        "pressure_history_hours": 5.8,
+        "pressure_history_hours": 5.6,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 03:00 AM",
-          "start_time": "2026-12-12T03:00:00-06:00",
-          "is_daytime": false,
-          "temperature_f": 41.0,
-          "wind_mph": 9.0,
-          "wind_direction": "S",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
         {
           "name": "Sat 04:00 AM",
           "start_time": "2026-12-12T04:00:00-06:00",
@@ -7490,6 +7480,16 @@
           "wind_direction": "S",
           "precipitation_probability": 1.0,
           "short_forecast": "Mostly Cloudy"
+        },
+        {
+          "name": "Sat 11:00 AM",
+          "start_time": "2026-12-12T11:00:00-06:00",
+          "is_daytime": true,
+          "temperature_f": 52.0,
+          "wind_mph": 14.0,
+          "wind_direction": "S",
+          "precipitation_probability": 1.0,
+          "short_forecast": "Partly Sunny"
         }
       ],
       "weather_location": {
@@ -7632,22 +7632,12 @@
         "pressure_change_inhg": 0.04,
         "pressure_adjustment": 0.0,
         "pressure_station": "KEKQ",
-        "pressure_observed_at": "2026-12-12T07:56:00+00:00",
+        "pressure_observed_at": "2026-12-12T08:56:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
         "pressure_history_hours": 6.0,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 03:00 AM",
-          "start_time": "2026-12-12T03:00:00-06:00",
-          "is_daytime": false,
-          "temperature_f": 35.0,
-          "wind_mph": 2.0,
-          "wind_direction": "S",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
         {
           "name": "Sat 04:00 AM",
           "start_time": "2026-12-12T04:00:00-06:00",
@@ -7717,6 +7707,16 @@
           "wind_direction": "S",
           "precipitation_probability": 0.0,
           "short_forecast": "Mostly Sunny"
+        },
+        {
+          "name": "Sat 11:00 AM",
+          "start_time": "2026-12-12T11:00:00-06:00",
+          "is_daytime": true,
+          "temperature_f": 54.0,
+          "wind_mph": 8.0,
+          "wind_direction": "S",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Partly Sunny"
         }
       ],
       "weather_location": {
@@ -7856,25 +7856,15 @@
         "temperature_trend": "Steady",
         "temperature_change_f": 1.2,
         "barometric_trend": "Steady",
-        "pressure_change_inhg": 0.02,
+        "pressure_change_inhg": 0.01,
         "pressure_adjustment": 0.0,
         "pressure_station": "KEVV",
-        "pressure_observed_at": "2026-12-12T08:45:00+00:00",
+        "pressure_observed_at": "2026-12-12T09:25:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
-        "pressure_history_hours": 5.8,
+        "pressure_history_hours": 5.6,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 03:00 AM",
-          "start_time": "2026-12-12T03:00:00-06:00",
-          "is_daytime": false,
-          "temperature_f": 39.0,
-          "wind_mph": 8.0,
-          "wind_direction": "S",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
         {
           "name": "Sat 04:00 AM",
           "start_time": "2026-12-12T04:00:00-06:00",
@@ -7944,6 +7934,16 @@
           "wind_direction": "S",
           "precipitation_probability": 0.0,
           "short_forecast": "Partly Sunny"
+        },
+        {
+          "name": "Sat 11:00 AM",
+          "start_time": "2026-12-12T11:00:00-06:00",
+          "is_daytime": true,
+          "temperature_f": 52.0,
+          "wind_mph": 15.0,
+          "wind_direction": "S",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Mostly Cloudy"
         }
       ],
       "weather_location": {
@@ -8093,16 +8093,6 @@
       },
       "periods": [
         {
-          "name": "Sat 03:00 AM",
-          "start_time": "2026-12-12T03:00:00-06:00",
-          "is_daytime": false,
-          "temperature_f": 36.0,
-          "wind_mph": 5.0,
-          "wind_direction": "S",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
-        {
           "name": "Sat 04:00 AM",
           "start_time": "2026-12-12T04:00:00-06:00",
           "is_daytime": false,
@@ -8167,6 +8157,16 @@
           "start_time": "2026-12-12T10:00:00-06:00",
           "is_daytime": true,
           "temperature_f": 48.0,
+          "wind_mph": 9.0,
+          "wind_direction": "S",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Partly Sunny"
+        },
+        {
+          "name": "Sat 11:00 AM",
+          "start_time": "2026-12-12T11:00:00-06:00",
+          "is_daytime": true,
+          "temperature_f": 51.0,
           "wind_mph": 9.0,
           "wind_direction": "S",
           "precipitation_probability": 0.0,
@@ -8310,25 +8310,15 @@
         "temperature_trend": "Steady",
         "temperature_change_f": 3.3,
         "barometric_trend": "Steady",
-        "pressure_change_inhg": 0.06,
+        "pressure_change_inhg": 0.04,
         "pressure_adjustment": 0.0,
         "pressure_station": "KHTS",
-        "pressure_observed_at": "2026-12-12T08:45:00+00:00",
+        "pressure_observed_at": "2026-12-12T09:25:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
-        "pressure_history_hours": 5.9,
+        "pressure_history_hours": 5.6,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 04:00 AM",
-          "start_time": "2026-12-12T04:00:00-05:00",
-          "is_daytime": false,
-          "temperature_f": 23.0,
-          "wind_mph": 2.0,
-          "wind_direction": "S",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
         {
           "name": "Sat 05:00 AM",
           "start_time": "2026-12-12T05:00:00-05:00",
@@ -8396,6 +8386,16 @@
           "temperature_f": 44.0,
           "wind_mph": 5.0,
           "wind_direction": "S",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Sunny"
+        },
+        {
+          "name": "Sat 12:00 PM",
+          "start_time": "2026-12-12T12:00:00-05:00",
+          "is_daytime": true,
+          "temperature_f": 51.0,
+          "wind_mph": 6.0,
+          "wind_direction": "SSW",
           "precipitation_probability": 0.0,
           "short_forecast": "Sunny"
         }
@@ -8535,22 +8535,12 @@
         "pressure_change_inhg": 0.04,
         "pressure_adjustment": 0.0,
         "pressure_station": "KIOB",
-        "pressure_observed_at": "2026-12-12T08:15:00+00:00",
+        "pressure_observed_at": "2026-12-12T09:15:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
         "pressure_history_hours": 6.0,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 04:00 AM",
-          "start_time": "2026-12-12T04:00:00-05:00",
-          "is_daytime": false,
-          "temperature_f": 29.0,
-          "wind_mph": 2.0,
-          "wind_direction": "SE",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
         {
           "name": "Sat 05:00 AM",
           "start_time": "2026-12-12T05:00:00-05:00",
@@ -8620,6 +8610,16 @@
           "wind_direction": "S",
           "precipitation_probability": 0.0,
           "short_forecast": "Sunny"
+        },
+        {
+          "name": "Sat 12:00 PM",
+          "start_time": "2026-12-12T12:00:00-05:00",
+          "is_daytime": true,
+          "temperature_f": 53.0,
+          "wind_mph": 5.0,
+          "wind_direction": "S",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Mostly Sunny"
         }
       ],
       "weather_location": {
@@ -8762,22 +8762,12 @@
         "pressure_change_inhg": 0.03,
         "pressure_adjustment": 0.0,
         "pressure_station": "KLEX",
-        "pressure_observed_at": "2026-12-12T08:45:00+00:00",
+        "pressure_observed_at": "2026-12-12T09:25:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
-        "pressure_history_hours": 5.8,
+        "pressure_history_hours": 5.6,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 04:00 AM",
-          "start_time": "2026-12-12T04:00:00-05:00",
-          "is_daytime": false,
-          "temperature_f": 35.0,
-          "wind_mph": 7.0,
-          "wind_direction": "S",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
         {
           "name": "Sat 05:00 AM",
           "start_time": "2026-12-12T05:00:00-05:00",
@@ -8847,6 +8837,16 @@
           "wind_direction": "S",
           "precipitation_probability": 0.0,
           "short_forecast": "Sunny"
+        },
+        {
+          "name": "Sat 12:00 PM",
+          "start_time": "2026-12-12T12:00:00-05:00",
+          "is_daytime": true,
+          "temperature_f": 53.0,
+          "wind_mph": 12.0,
+          "wind_direction": "S",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Mostly Sunny"
         }
       ],
       "weather_location": {
@@ -8986,25 +8986,15 @@
         "temperature_trend": "Steady",
         "temperature_change_f": 4.2,
         "barometric_trend": "Steady",
-        "pressure_change_inhg": 0.04,
+        "pressure_change_inhg": 0.03,
         "pressure_adjustment": 0.0,
         "pressure_station": "KFGX",
-        "pressure_observed_at": "2026-12-12T08:15:00+00:00",
+        "pressure_observed_at": "2026-12-12T09:15:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
         "pressure_history_hours": 6.0,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 04:00 AM",
-          "start_time": "2026-12-12T04:00:00-05:00",
-          "is_daytime": false,
-          "temperature_f": 31.0,
-          "wind_mph": 3.0,
-          "wind_direction": "S",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
         {
           "name": "Sat 05:00 AM",
           "start_time": "2026-12-12T05:00:00-05:00",
@@ -9074,6 +9064,16 @@
           "wind_direction": "S",
           "precipitation_probability": 0.0,
           "short_forecast": "Sunny"
+        },
+        {
+          "name": "Sat 12:00 PM",
+          "start_time": "2026-12-12T12:00:00-05:00",
+          "is_daytime": true,
+          "temperature_f": 52.0,
+          "wind_mph": 9.0,
+          "wind_direction": "SSW",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Mostly Sunny"
         }
       ],
       "weather_location": {
@@ -9223,16 +9223,6 @@
       },
       "periods": [
         {
-          "name": "Sat 04:00 AM",
-          "start_time": "2026-12-12T04:00:00-05:00",
-          "is_daytime": false,
-          "temperature_f": 25.0,
-          "wind_mph": 3.0,
-          "wind_direction": "SE",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Patchy Fog"
-        },
-        {
           "name": "Sat 05:00 AM",
           "start_time": "2026-12-12T05:00:00-05:00",
           "is_daytime": false,
@@ -9297,6 +9287,16 @@
           "start_time": "2026-12-12T11:00:00-05:00",
           "is_daytime": true,
           "temperature_f": 44.0,
+          "wind_mph": 3.0,
+          "wind_direction": "S",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Sunny"
+        },
+        {
+          "name": "Sat 12:00 PM",
+          "start_time": "2026-12-12T12:00:00-05:00",
+          "is_daytime": true,
+          "temperature_f": 52.0,
           "wind_mph": 3.0,
           "wind_direction": "S",
           "precipitation_probability": 0.0,
@@ -9433,22 +9433,12 @@
         "pressure_change_inhg": 0.03,
         "pressure_adjustment": 0.0,
         "pressure_station": "KLEX",
-        "pressure_observed_at": "2026-12-12T08:45:00+00:00",
+        "pressure_observed_at": "2026-12-12T09:25:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
-        "pressure_history_hours": 5.8,
+        "pressure_history_hours": 5.6,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 04:00 AM",
-          "start_time": "2026-12-12T04:00:00-05:00",
-          "is_daytime": false,
-          "temperature_f": 34.0,
-          "wind_mph": 6.0,
-          "wind_direction": "S",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
         {
           "name": "Sat 05:00 AM",
           "start_time": "2026-12-12T05:00:00-05:00",
@@ -9518,6 +9508,16 @@
           "wind_direction": "S",
           "precipitation_probability": 0.0,
           "short_forecast": "Sunny"
+        },
+        {
+          "name": "Sat 12:00 PM",
+          "start_time": "2026-12-12T12:00:00-05:00",
+          "is_daytime": true,
+          "temperature_f": 53.0,
+          "wind_mph": 12.0,
+          "wind_direction": "S",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Mostly Sunny"
         }
       ],
       "weather_location": {
@@ -9657,25 +9657,15 @@
         "temperature_trend": "Steady",
         "temperature_change_f": -1.5,
         "barometric_trend": "Steady",
-        "pressure_change_inhg": -0.0,
+        "pressure_change_inhg": 0.0,
         "pressure_adjustment": 0.0,
         "pressure_station": "KPAH",
-        "pressure_observed_at": "2026-12-12T08:05:00+00:00",
+        "pressure_observed_at": "2026-12-12T09:25:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
-        "pressure_history_hours": 5.2,
+        "pressure_history_hours": 5.6,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 03:00 AM",
-          "start_time": "2026-12-12T03:00:00-06:00",
-          "is_daytime": false,
-          "temperature_f": 43.0,
-          "wind_mph": 10.0,
-          "wind_direction": "S",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
         {
           "name": "Sat 04:00 AM",
           "start_time": "2026-12-12T04:00:00-06:00",
@@ -9744,6 +9734,16 @@
           "wind_mph": 16.0,
           "wind_direction": "S",
           "precipitation_probability": 3.0,
+          "short_forecast": "Mostly Cloudy"
+        },
+        {
+          "name": "Sat 11:00 AM",
+          "start_time": "2026-12-12T11:00:00-06:00",
+          "is_daytime": true,
+          "temperature_f": 53.0,
+          "wind_mph": 16.0,
+          "wind_direction": "S",
+          "precipitation_probability": 4.0,
           "short_forecast": "Mostly Cloudy"
         }
       ],
@@ -9884,25 +9884,15 @@
         "temperature_trend": "Steady",
         "temperature_change_f": 2.7,
         "barometric_trend": "Steady",
-        "pressure_change_inhg": 0.02,
+        "pressure_change_inhg": 0.01,
         "pressure_adjustment": 0.0,
         "pressure_station": "KCVG",
-        "pressure_observed_at": "2026-12-12T08:45:00+00:00",
+        "pressure_observed_at": "2026-12-12T09:25:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
-        "pressure_history_hours": 5.9,
+        "pressure_history_hours": 5.6,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 04:00 AM",
-          "start_time": "2026-12-12T04:00:00-05:00",
-          "is_daytime": false,
-          "temperature_f": 34.0,
-          "wind_mph": 5.0,
-          "wind_direction": "S",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
         {
           "name": "Sat 05:00 AM",
           "start_time": "2026-12-12T05:00:00-05:00",
@@ -9972,6 +9962,16 @@
           "wind_direction": "S",
           "precipitation_probability": 0.0,
           "short_forecast": "Sunny"
+        },
+        {
+          "name": "Sat 12:00 PM",
+          "start_time": "2026-12-12T12:00:00-05:00",
+          "is_daytime": true,
+          "temperature_f": 52.0,
+          "wind_mph": 9.0,
+          "wind_direction": "S",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Mostly Sunny"
         }
       ],
       "weather_location": {
@@ -10121,16 +10121,6 @@
       },
       "periods": [
         {
-          "name": "Sat 04:00 AM",
-          "start_time": "2026-12-12T04:00:00-05:00",
-          "is_daytime": false,
-          "temperature_f": 35.0,
-          "wind_mph": 7.0,
-          "wind_direction": "S",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
-        {
           "name": "Sat 05:00 AM",
           "start_time": "2026-12-12T05:00:00-05:00",
           "is_daytime": false,
@@ -10199,6 +10189,16 @@
           "wind_direction": "S",
           "precipitation_probability": 0.0,
           "short_forecast": "Sunny"
+        },
+        {
+          "name": "Sat 12:00 PM",
+          "start_time": "2026-12-12T12:00:00-05:00",
+          "is_daytime": true,
+          "temperature_f": 51.0,
+          "wind_mph": 10.0,
+          "wind_direction": "S",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Partly Sunny"
         }
       ],
       "weather_location": {
@@ -10338,25 +10338,15 @@
         "temperature_trend": "Steady",
         "temperature_change_f": 2.2,
         "barometric_trend": "Steady",
-        "pressure_change_inhg": 0.02,
+        "pressure_change_inhg": 0.01,
         "pressure_adjustment": 0.0,
         "pressure_station": "KCVG",
-        "pressure_observed_at": "2026-12-12T08:45:00+00:00",
+        "pressure_observed_at": "2026-12-12T09:25:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
-        "pressure_history_hours": 5.9,
+        "pressure_history_hours": 5.6,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 04:00 AM",
-          "start_time": "2026-12-12T04:00:00-05:00",
-          "is_daytime": false,
-          "temperature_f": 35.0,
-          "wind_mph": 7.0,
-          "wind_direction": "S",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
         {
           "name": "Sat 05:00 AM",
           "start_time": "2026-12-12T05:00:00-05:00",
@@ -10426,6 +10416,16 @@
           "wind_direction": "S",
           "precipitation_probability": 0.0,
           "short_forecast": "Sunny"
+        },
+        {
+          "name": "Sat 12:00 PM",
+          "start_time": "2026-12-12T12:00:00-05:00",
+          "is_daytime": true,
+          "temperature_f": 52.0,
+          "wind_mph": 12.0,
+          "wind_direction": "S",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Mostly Sunny"
         }
       ],
       "weather_location": {
@@ -10565,25 +10565,15 @@
         "temperature_trend": "Steady",
         "temperature_change_f": -0.2,
         "barometric_trend": "Steady",
-        "pressure_change_inhg": -0.0,
+        "pressure_change_inhg": 0.0,
         "pressure_adjustment": 0.0,
         "pressure_station": "KPAH",
-        "pressure_observed_at": "2026-12-12T08:05:00+00:00",
+        "pressure_observed_at": "2026-12-12T09:25:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
-        "pressure_history_hours": 5.2,
+        "pressure_history_hours": 5.6,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 03:00 AM",
-          "start_time": "2026-12-12T03:00:00-06:00",
-          "is_daytime": false,
-          "temperature_f": 42.0,
-          "wind_mph": 10.0,
-          "wind_direction": "S",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
         {
           "name": "Sat 04:00 AM",
           "start_time": "2026-12-12T04:00:00-06:00",
@@ -10652,6 +10642,16 @@
           "wind_mph": 15.0,
           "wind_direction": "S",
           "precipitation_probability": 1.0,
+          "short_forecast": "Partly Sunny"
+        },
+        {
+          "name": "Sat 11:00 AM",
+          "start_time": "2026-12-12T11:00:00-06:00",
+          "is_daytime": true,
+          "temperature_f": 52.0,
+          "wind_mph": 16.0,
+          "wind_direction": "S",
+          "precipitation_probability": 2.0,
           "short_forecast": "Partly Sunny"
         }
       ],
@@ -10795,22 +10795,12 @@
         "pressure_change_inhg": 0.04,
         "pressure_adjustment": 0.0,
         "pressure_station": "KEKX",
-        "pressure_observed_at": "2026-12-12T08:15:00+00:00",
+        "pressure_observed_at": "2026-12-12T09:15:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
         "pressure_history_hours": 6.0,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 03:00 AM",
-          "start_time": "2026-12-12T03:00:00-06:00",
-          "is_daytime": false,
-          "temperature_f": 35.0,
-          "wind_mph": 6.0,
-          "wind_direction": "S",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
         {
           "name": "Sat 04:00 AM",
           "start_time": "2026-12-12T04:00:00-06:00",
@@ -10880,6 +10870,16 @@
           "wind_direction": "S",
           "precipitation_probability": 0.0,
           "short_forecast": "Mostly Cloudy"
+        },
+        {
+          "name": "Sat 11:00 AM",
+          "start_time": "2026-12-12T11:00:00-06:00",
+          "is_daytime": true,
+          "temperature_f": 51.0,
+          "wind_mph": 12.0,
+          "wind_direction": "S",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Partly Sunny"
         }
       ],
       "weather_location": {
@@ -11019,25 +11019,15 @@
         "temperature_trend": "Steady",
         "temperature_change_f": 4.5,
         "barometric_trend": "Steady",
-        "pressure_change_inhg": 0.01,
+        "pressure_change_inhg": 0.02,
         "pressure_adjustment": 0.0,
-        "pressure_station": "KAAS",
-        "pressure_observed_at": "2026-12-12T06:15:00+00:00",
+        "pressure_station": "KGLW",
+        "pressure_observed_at": "2026-12-12T06:55:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
-        "pressure_history_hours": 6.0,
+        "pressure_history_hours": 5.3,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 03:00 AM",
-          "start_time": "2026-12-12T03:00:00-06:00",
-          "is_daytime": false,
-          "temperature_f": 34.0,
-          "wind_mph": 3.0,
-          "wind_direction": "SE",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
         {
           "name": "Sat 04:00 AM",
           "start_time": "2026-12-12T04:00:00-06:00",
@@ -11104,6 +11094,16 @@
           "is_daytime": true,
           "temperature_f": 49.0,
           "wind_mph": 8.0,
+          "wind_direction": "S",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Partly Sunny"
+        },
+        {
+          "name": "Sat 11:00 AM",
+          "start_time": "2026-12-12T11:00:00-06:00",
+          "is_daytime": true,
+          "temperature_f": 53.0,
+          "wind_mph": 9.0,
           "wind_direction": "S",
           "precipitation_probability": 0.0,
           "short_forecast": "Partly Sunny"
@@ -11246,25 +11246,15 @@
         "temperature_trend": "Steady",
         "temperature_change_f": 4.2,
         "barometric_trend": "Steady",
-        "pressure_change_inhg": 0.05,
+        "pressure_change_inhg": 0.04,
         "pressure_adjustment": 0.0,
         "pressure_station": "KDWU",
-        "pressure_observed_at": "2026-12-12T08:45:00+00:00",
+        "pressure_observed_at": "2026-12-12T09:25:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
-        "pressure_history_hours": 5.8,
+        "pressure_history_hours": 5.6,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 04:00 AM",
-          "start_time": "2026-12-12T04:00:00-05:00",
-          "is_daytime": false,
-          "temperature_f": 28.0,
-          "wind_mph": 3.0,
-          "wind_direction": "S",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
         {
           "name": "Sat 05:00 AM",
           "start_time": "2026-12-12T05:00:00-05:00",
@@ -11331,6 +11321,16 @@
           "is_daytime": true,
           "temperature_f": 44.0,
           "wind_mph": 5.0,
+          "wind_direction": "S",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Sunny"
+        },
+        {
+          "name": "Sat 12:00 PM",
+          "start_time": "2026-12-12T12:00:00-05:00",
+          "is_daytime": true,
+          "temperature_f": 50.0,
+          "wind_mph": 6.0,
           "wind_direction": "S",
           "precipitation_probability": 0.0,
           "short_forecast": "Sunny"
@@ -11473,25 +11473,15 @@
         "temperature_trend": "Steady",
         "temperature_change_f": 0.7,
         "barometric_trend": "Steady",
-        "pressure_change_inhg": 0.03,
+        "pressure_change_inhg": 0.02,
         "pressure_adjustment": 0.0,
         "pressure_station": "KKY8",
-        "pressure_observed_at": "2026-12-12T08:15:00+00:00",
+        "pressure_observed_at": "2026-12-12T09:15:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
-        "pressure_history_hours": 5.7,
+        "pressure_history_hours": 6.0,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 03:00 AM",
-          "start_time": "2026-12-12T03:00:00-06:00",
-          "is_daytime": false,
-          "temperature_f": 37.0,
-          "wind_mph": 7.0,
-          "wind_direction": "S",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
         {
           "name": "Sat 04:00 AM",
           "start_time": "2026-12-12T04:00:00-06:00",
@@ -11557,6 +11547,16 @@
           "start_time": "2026-12-12T10:00:00-06:00",
           "is_daytime": true,
           "temperature_f": 49.0,
+          "wind_mph": 13.0,
+          "wind_direction": "S",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Partly Sunny"
+        },
+        {
+          "name": "Sat 11:00 AM",
+          "start_time": "2026-12-12T11:00:00-06:00",
+          "is_daytime": true,
+          "temperature_f": 52.0,
           "wind_mph": 13.0,
           "wind_direction": "S",
           "precipitation_probability": 0.0,
@@ -11703,22 +11703,12 @@
         "pressure_change_inhg": 0.04,
         "pressure_adjustment": 0.0,
         "pressure_station": "KEKX",
-        "pressure_observed_at": "2026-12-12T08:15:00+00:00",
+        "pressure_observed_at": "2026-12-12T09:15:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
         "pressure_history_hours": 6.0,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 04:00 AM",
-          "start_time": "2026-12-12T04:00:00-05:00",
-          "is_daytime": false,
-          "temperature_f": 35.0,
-          "wind_mph": 6.0,
-          "wind_direction": "S",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
         {
           "name": "Sat 05:00 AM",
           "start_time": "2026-12-12T05:00:00-05:00",
@@ -11788,6 +11778,16 @@
           "wind_direction": "S",
           "precipitation_probability": 0.0,
           "short_forecast": "Partly Sunny"
+        },
+        {
+          "name": "Sat 12:00 PM",
+          "start_time": "2026-12-12T12:00:00-05:00",
+          "is_daytime": true,
+          "temperature_f": 51.0,
+          "wind_mph": 12.0,
+          "wind_direction": "S",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Mostly Cloudy"
         }
       ],
       "weather_location": {
@@ -11937,16 +11937,6 @@
       },
       "periods": [
         {
-          "name": "Sat 04:00 AM",
-          "start_time": "2026-12-12T04:00:00-05:00",
-          "is_daytime": false,
-          "temperature_f": 25.0,
-          "wind_mph": 3.0,
-          "wind_direction": "S",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Patchy Fog"
-        },
-        {
           "name": "Sat 05:00 AM",
           "start_time": "2026-12-12T05:00:00-05:00",
           "is_daytime": false,
@@ -12015,6 +12005,16 @@
           "wind_direction": "S",
           "precipitation_probability": 0.0,
           "short_forecast": "Sunny"
+        },
+        {
+          "name": "Sat 12:00 PM",
+          "start_time": "2026-12-12T12:00:00-05:00",
+          "is_daytime": true,
+          "temperature_f": 48.0,
+          "wind_mph": 5.0,
+          "wind_direction": "S",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Mostly Sunny"
         }
       ],
       "weather_location": {
@@ -12144,25 +12144,15 @@
         "temperature_trend": "Steady",
         "temperature_change_f": 4.8,
         "barometric_trend": "Steady",
-        "pressure_change_inhg": 0.04,
+        "pressure_change_inhg": 0.03,
         "pressure_adjustment": 0.0,
         "pressure_station": "K27K",
-        "pressure_observed_at": "2026-12-12T08:15:00+00:00",
+        "pressure_observed_at": "2026-12-12T09:15:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
-        "pressure_history_hours": 5.7,
+        "pressure_history_hours": 6.0,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 04:00 AM",
-          "start_time": "2026-12-12T04:00:00-05:00",
-          "is_daytime": false,
-          "temperature_f": 31.0,
-          "wind_mph": 5.0,
-          "wind_direction": "S",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
         {
           "name": "Sat 05:00 AM",
           "start_time": "2026-12-12T05:00:00-05:00",
@@ -12232,6 +12222,16 @@
           "wind_direction": "S",
           "precipitation_probability": 0.0,
           "short_forecast": "Sunny"
+        },
+        {
+          "name": "Sat 12:00 PM",
+          "start_time": "2026-12-12T12:00:00-05:00",
+          "is_daytime": true,
+          "temperature_f": 51.0,
+          "wind_mph": 12.0,
+          "wind_direction": "S",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Mostly Sunny"
         }
       ],
       "weather_location": {
@@ -12381,16 +12381,6 @@
       },
       "periods": [
         {
-          "name": "Sat 03:00 AM",
-          "start_time": "2026-12-12T03:00:00-06:00",
-          "is_daytime": false,
-          "temperature_f": 36.0,
-          "wind_mph": 3.0,
-          "wind_direction": "S",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
-        {
           "name": "Sat 04:00 AM",
           "start_time": "2026-12-12T04:00:00-06:00",
           "is_daytime": false,
@@ -12456,6 +12446,16 @@
           "is_daytime": true,
           "temperature_f": 48.0,
           "wind_mph": 8.0,
+          "wind_direction": "S",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Partly Sunny"
+        },
+        {
+          "name": "Sat 11:00 AM",
+          "start_time": "2026-12-12T11:00:00-06:00",
+          "is_daytime": true,
+          "temperature_f": 51.0,
+          "wind_mph": 9.0,
           "wind_direction": "S",
           "precipitation_probability": 0.0,
           "short_forecast": "Partly Sunny"
@@ -12598,25 +12598,15 @@
         "temperature_trend": "Steady",
         "temperature_change_f": -0.7,
         "barometric_trend": "Steady",
-        "pressure_change_inhg": 0.01,
+        "pressure_change_inhg": 0.0,
         "pressure_adjustment": 0.0,
         "pressure_station": "KEHR",
-        "pressure_observed_at": "2026-12-12T08:45:00+00:00",
+        "pressure_observed_at": "2026-12-12T09:25:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
-        "pressure_history_hours": 5.8,
+        "pressure_history_hours": 5.6,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 03:00 AM",
-          "start_time": "2026-12-12T03:00:00-06:00",
-          "is_daytime": false,
-          "temperature_f": 39.0,
-          "wind_mph": 9.0,
-          "wind_direction": "S",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
         {
           "name": "Sat 04:00 AM",
           "start_time": "2026-12-12T04:00:00-06:00",
@@ -12685,6 +12675,16 @@
           "wind_mph": 14.0,
           "wind_direction": "S",
           "precipitation_probability": 0.0,
+          "short_forecast": "Mostly Cloudy"
+        },
+        {
+          "name": "Sat 11:00 AM",
+          "start_time": "2026-12-12T11:00:00-06:00",
+          "is_daytime": true,
+          "temperature_f": 52.0,
+          "wind_mph": 15.0,
+          "wind_direction": "S",
+          "precipitation_probability": 1.0,
           "short_forecast": "Mostly Cloudy"
         }
       ],
@@ -12825,25 +12825,15 @@
         "temperature_trend": "Steady",
         "temperature_change_f": 2.0,
         "barometric_trend": "Steady",
-        "pressure_change_inhg": 0.01,
+        "pressure_change_inhg": 0.02,
         "pressure_adjustment": 0.0,
         "pressure_station": "KIMS",
-        "pressure_observed_at": "2026-12-12T08:35:00+00:00",
+        "pressure_observed_at": "2026-12-12T09:15:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
         "pressure_history_hours": 6.0,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 04:00 AM",
-          "start_time": "2026-12-12T04:00:00-05:00",
-          "is_daytime": false,
-          "temperature_f": 35.0,
-          "wind_mph": 8.0,
-          "wind_direction": "S",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
         {
           "name": "Sat 05:00 AM",
           "start_time": "2026-12-12T05:00:00-05:00",
@@ -12913,6 +12903,16 @@
           "wind_direction": "S",
           "precipitation_probability": 0.0,
           "short_forecast": "Sunny"
+        },
+        {
+          "name": "Sat 12:00 PM",
+          "start_time": "2026-12-12T12:00:00-05:00",
+          "is_daytime": true,
+          "temperature_f": 51.0,
+          "wind_mph": 13.0,
+          "wind_direction": "S",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Mostly Sunny"
         }
       ],
       "weather_location": {
@@ -13052,25 +13052,15 @@
         "temperature_trend": "Steady",
         "temperature_change_f": -0.8,
         "barometric_trend": "Steady",
-        "pressure_change_inhg": -0.0,
+        "pressure_change_inhg": 0.0,
         "pressure_adjustment": 0.0,
         "pressure_station": "KPAH",
-        "pressure_observed_at": "2026-12-12T08:05:00+00:00",
+        "pressure_observed_at": "2026-12-12T09:25:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
-        "pressure_history_hours": 5.2,
+        "pressure_history_hours": 5.6,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 03:00 AM",
-          "start_time": "2026-12-12T03:00:00-06:00",
-          "is_daytime": false,
-          "temperature_f": 42.0,
-          "wind_mph": 9.0,
-          "wind_direction": "S",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
         {
           "name": "Sat 04:00 AM",
           "start_time": "2026-12-12T04:00:00-06:00",
@@ -13140,6 +13130,16 @@
           "wind_direction": "S",
           "precipitation_probability": 3.0,
           "short_forecast": "Partly Sunny"
+        },
+        {
+          "name": "Sat 11:00 AM",
+          "start_time": "2026-12-12T11:00:00-06:00",
+          "is_daytime": true,
+          "temperature_f": 52.0,
+          "wind_mph": 17.0,
+          "wind_direction": "S",
+          "precipitation_probability": 3.0,
+          "short_forecast": "Mostly Cloudy"
         }
       ],
       "weather_location": {
@@ -13279,25 +13279,15 @@
         "temperature_trend": "Steady",
         "temperature_change_f": 0.2,
         "barometric_trend": "Steady",
-        "pressure_change_inhg": 0.01,
+        "pressure_change_inhg": 0.0,
         "pressure_adjustment": 0.0,
         "pressure_station": "KEHR",
-        "pressure_observed_at": "2026-12-12T08:45:00+00:00",
+        "pressure_observed_at": "2026-12-12T09:25:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
-        "pressure_history_hours": 5.8,
+        "pressure_history_hours": 5.6,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 03:00 AM",
-          "start_time": "2026-12-12T03:00:00-06:00",
-          "is_daytime": false,
-          "temperature_f": 40.0,
-          "wind_mph": 7.0,
-          "wind_direction": "S",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
         {
           "name": "Sat 04:00 AM",
           "start_time": "2026-12-12T04:00:00-06:00",
@@ -13366,6 +13356,16 @@
           "wind_mph": 13.0,
           "wind_direction": "S",
           "precipitation_probability": 0.0,
+          "short_forecast": "Mostly Cloudy"
+        },
+        {
+          "name": "Sat 11:00 AM",
+          "start_time": "2026-12-12T11:00:00-06:00",
+          "is_daytime": true,
+          "temperature_f": 53.0,
+          "wind_mph": 13.0,
+          "wind_direction": "S",
+          "precipitation_probability": 1.0,
           "short_forecast": "Mostly Cloudy"
         }
       ],
@@ -13509,22 +13509,12 @@
         "pressure_change_inhg": 0.04,
         "pressure_adjustment": 0.0,
         "pressure_station": "KLOZ",
-        "pressure_observed_at": "2026-12-12T08:45:00+00:00",
+        "pressure_observed_at": "2026-12-12T09:25:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
-        "pressure_history_hours": 5.9,
+        "pressure_history_hours": 5.6,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 04:00 AM",
-          "start_time": "2026-12-12T04:00:00-05:00",
-          "is_daytime": false,
-          "temperature_f": 26.0,
-          "wind_mph": 2.0,
-          "wind_direction": "S",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
         {
           "name": "Sat 05:00 AM",
           "start_time": "2026-12-12T05:00:00-05:00",
@@ -13594,6 +13584,16 @@
           "wind_direction": "S",
           "precipitation_probability": 0.0,
           "short_forecast": "Sunny"
+        },
+        {
+          "name": "Sat 12:00 PM",
+          "start_time": "2026-12-12T12:00:00-05:00",
+          "is_daytime": true,
+          "temperature_f": 51.0,
+          "wind_mph": 6.0,
+          "wind_direction": "S",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Mostly Sunny"
         }
       ],
       "weather_location": {
@@ -13733,25 +13733,15 @@
         "temperature_trend": "Steady",
         "temperature_change_f": 2.7,
         "barometric_trend": "Steady",
-        "pressure_change_inhg": 0.03,
+        "pressure_change_inhg": 0.02,
         "pressure_adjustment": 0.0,
         "pressure_station": "KLOU",
-        "pressure_observed_at": "2026-12-12T08:45:00+00:00",
+        "pressure_observed_at": "2026-12-12T09:25:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
-        "pressure_history_hours": 5.9,
+        "pressure_history_hours": 5.6,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 04:00 AM",
-          "start_time": "2026-12-12T04:00:00-05:00",
-          "is_daytime": false,
-          "temperature_f": 36.0,
-          "wind_mph": 7.0,
-          "wind_direction": "S",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
         {
           "name": "Sat 05:00 AM",
           "start_time": "2026-12-12T05:00:00-05:00",
@@ -13821,6 +13811,16 @@
           "wind_direction": "S",
           "precipitation_probability": 0.0,
           "short_forecast": "Sunny"
+        },
+        {
+          "name": "Sat 12:00 PM",
+          "start_time": "2026-12-12T12:00:00-05:00",
+          "is_daytime": true,
+          "temperature_f": 53.0,
+          "wind_mph": 14.0,
+          "wind_direction": "S",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Partly Sunny"
         }
       ],
       "weather_location": {
@@ -13963,22 +13963,12 @@
         "pressure_change_inhg": 0.03,
         "pressure_adjustment": 0.0,
         "pressure_station": "KLEX",
-        "pressure_observed_at": "2026-12-12T08:45:00+00:00",
+        "pressure_observed_at": "2026-12-12T09:25:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
-        "pressure_history_hours": 5.8,
+        "pressure_history_hours": 5.6,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 04:00 AM",
-          "start_time": "2026-12-12T04:00:00-05:00",
-          "is_daytime": false,
-          "temperature_f": 35.0,
-          "wind_mph": 7.0,
-          "wind_direction": "S",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
         {
           "name": "Sat 05:00 AM",
           "start_time": "2026-12-12T05:00:00-05:00",
@@ -14044,6 +14034,16 @@
           "start_time": "2026-12-12T11:00:00-05:00",
           "is_daytime": true,
           "temperature_f": 48.0,
+          "wind_mph": 12.0,
+          "wind_direction": "S",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Mostly Sunny"
+        },
+        {
+          "name": "Sat 12:00 PM",
+          "start_time": "2026-12-12T12:00:00-05:00",
+          "is_daytime": true,
+          "temperature_f": 52.0,
           "wind_mph": 12.0,
           "wind_direction": "S",
           "precipitation_probability": 0.0,
@@ -14197,16 +14197,6 @@
       },
       "periods": [
         {
-          "name": "Sat 04:00 AM",
-          "start_time": "2026-12-12T04:00:00-05:00",
-          "is_daytime": false,
-          "temperature_f": 23.0,
-          "wind_mph": 1.0,
-          "wind_direction": "ESE",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Patchy Fog"
-        },
-        {
           "name": "Sat 05:00 AM",
           "start_time": "2026-12-12T05:00:00-05:00",
           "is_daytime": false,
@@ -14271,6 +14261,16 @@
           "start_time": "2026-12-12T11:00:00-05:00",
           "is_daytime": true,
           "temperature_f": 44.0,
+          "wind_mph": 3.0,
+          "wind_direction": "S",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Sunny"
+        },
+        {
+          "name": "Sat 12:00 PM",
+          "start_time": "2026-12-12T12:00:00-05:00",
+          "is_daytime": true,
+          "temperature_f": 51.0,
           "wind_mph": 3.0,
           "wind_direction": "S",
           "precipitation_probability": 0.0,
@@ -14409,25 +14409,15 @@
         "temperature_trend": "Steady",
         "temperature_change_f": 3.2,
         "barometric_trend": "Steady",
-        "pressure_change_inhg": 0.02,
+        "pressure_change_inhg": 0.01,
         "pressure_adjustment": 0.0,
         "pressure_station": "KCVG",
-        "pressure_observed_at": "2026-12-12T08:45:00+00:00",
+        "pressure_observed_at": "2026-12-12T09:25:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
-        "pressure_history_hours": 5.9,
+        "pressure_history_hours": 5.6,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 04:00 AM",
-          "start_time": "2026-12-12T04:00:00-05:00",
-          "is_daytime": false,
-          "temperature_f": 33.0,
-          "wind_mph": 8.0,
-          "wind_direction": "S",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
         {
           "name": "Sat 05:00 AM",
           "start_time": "2026-12-12T05:00:00-05:00",
@@ -14493,6 +14483,16 @@
           "start_time": "2026-12-12T11:00:00-05:00",
           "is_daytime": true,
           "temperature_f": 47.0,
+          "wind_mph": 12.0,
+          "wind_direction": "S",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Sunny"
+        },
+        {
+          "name": "Sat 12:00 PM",
+          "start_time": "2026-12-12T12:00:00-05:00",
+          "is_daytime": true,
+          "temperature_f": 51.0,
           "wind_mph": 12.0,
           "wind_direction": "S",
           "precipitation_probability": 0.0,
@@ -14646,16 +14646,6 @@
       },
       "periods": [
         {
-          "name": "Sat 04:00 AM",
-          "start_time": "2026-12-12T04:00:00-05:00",
-          "is_daytime": false,
-          "temperature_f": 22.0,
-          "wind_mph": 2.0,
-          "wind_direction": "SSE",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
-        {
           "name": "Sat 05:00 AM",
           "start_time": "2026-12-12T05:00:00-05:00",
           "is_daytime": false,
@@ -14724,6 +14714,16 @@
           "wind_direction": "S",
           "precipitation_probability": 0.0,
           "short_forecast": "Sunny"
+        },
+        {
+          "name": "Sat 12:00 PM",
+          "start_time": "2026-12-12T12:00:00-05:00",
+          "is_daytime": true,
+          "temperature_f": 51.0,
+          "wind_mph": 5.0,
+          "wind_direction": "S",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Mostly Sunny"
         }
       ],
       "weather_location": {
@@ -14856,22 +14856,12 @@
         "pressure_change_inhg": 0.04,
         "pressure_adjustment": 0.0,
         "pressure_station": "KLOZ",
-        "pressure_observed_at": "2026-12-12T08:45:00+00:00",
+        "pressure_observed_at": "2026-12-12T09:25:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
-        "pressure_history_hours": 5.9,
+        "pressure_history_hours": 5.6,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 04:00 AM",
-          "start_time": "2026-12-12T04:00:00-05:00",
-          "is_daytime": false,
-          "temperature_f": 28.0,
-          "wind_mph": 3.0,
-          "wind_direction": "SE",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
         {
           "name": "Sat 05:00 AM",
           "start_time": "2026-12-12T05:00:00-05:00",
@@ -14941,6 +14931,16 @@
           "wind_direction": "SSE",
           "precipitation_probability": 0.0,
           "short_forecast": "Sunny"
+        },
+        {
+          "name": "Sat 12:00 PM",
+          "start_time": "2026-12-12T12:00:00-05:00",
+          "is_daytime": true,
+          "temperature_f": 50.0,
+          "wind_mph": 6.0,
+          "wind_direction": "S",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Partly Sunny"
         }
       ],
       "weather_location": {
@@ -15083,22 +15083,12 @@
         "pressure_change_inhg": 0.04,
         "pressure_adjustment": 0.0,
         "pressure_station": "KEKX",
-        "pressure_observed_at": "2026-12-12T08:15:00+00:00",
+        "pressure_observed_at": "2026-12-12T09:15:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
         "pressure_history_hours": 6.0,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 04:00 AM",
-          "start_time": "2026-12-12T04:00:00-05:00",
-          "is_daytime": false,
-          "temperature_f": 35.0,
-          "wind_mph": 7.0,
-          "wind_direction": "S",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
         {
           "name": "Sat 05:00 AM",
           "start_time": "2026-12-12T05:00:00-05:00",
@@ -15168,6 +15158,16 @@
           "wind_direction": "S",
           "precipitation_probability": 0.0,
           "short_forecast": "Partly Sunny"
+        },
+        {
+          "name": "Sat 12:00 PM",
+          "start_time": "2026-12-12T12:00:00-05:00",
+          "is_daytime": true,
+          "temperature_f": 51.0,
+          "wind_mph": 12.0,
+          "wind_direction": "S",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Mostly Cloudy"
         }
       ],
       "weather_location": {
@@ -15308,22 +15308,12 @@
         "pressure_change_inhg": 0.04,
         "pressure_adjustment": 0.0,
         "pressure_station": "KLOZ",
-        "pressure_observed_at": "2026-12-12T08:45:00+00:00",
+        "pressure_observed_at": "2026-12-12T09:25:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
-        "pressure_history_hours": 5.9,
+        "pressure_history_hours": 5.6,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 04:00 AM",
-          "start_time": "2026-12-12T04:00:00-05:00",
-          "is_daytime": false,
-          "temperature_f": 30.0,
-          "wind_mph": 2.0,
-          "wind_direction": "SSE",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
         {
           "name": "Sat 05:00 AM",
           "start_time": "2026-12-12T05:00:00-05:00",
@@ -15393,6 +15383,16 @@
           "wind_direction": "S",
           "precipitation_probability": 0.0,
           "short_forecast": "Sunny"
+        },
+        {
+          "name": "Sat 12:00 PM",
+          "start_time": "2026-12-12T12:00:00-05:00",
+          "is_daytime": true,
+          "temperature_f": 51.0,
+          "wind_mph": 8.0,
+          "wind_direction": "S",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Partly Sunny"
         }
       ],
       "weather_location": {
@@ -15532,25 +15532,15 @@
         "temperature_trend": "Steady",
         "temperature_change_f": 4.5,
         "barometric_trend": "Steady",
-        "pressure_change_inhg": 0.06,
+        "pressure_change_inhg": 0.04,
         "pressure_adjustment": 0.0,
         "pressure_station": "KHTS",
-        "pressure_observed_at": "2026-12-12T08:45:00+00:00",
+        "pressure_observed_at": "2026-12-12T09:25:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
-        "pressure_history_hours": 5.9,
+        "pressure_history_hours": 5.6,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 04:00 AM",
-          "start_time": "2026-12-12T04:00:00-05:00",
-          "is_daytime": false,
-          "temperature_f": 27.0,
-          "wind_mph": 2.0,
-          "wind_direction": "S",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
         {
           "name": "Sat 05:00 AM",
           "start_time": "2026-12-12T05:00:00-05:00",
@@ -15617,6 +15607,16 @@
           "is_daytime": true,
           "temperature_f": 46.0,
           "wind_mph": 3.0,
+          "wind_direction": "S",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Sunny"
+        },
+        {
+          "name": "Sat 12:00 PM",
+          "start_time": "2026-12-12T12:00:00-05:00",
+          "is_daytime": true,
+          "temperature_f": 52.0,
+          "wind_mph": 5.0,
           "wind_direction": "S",
           "precipitation_probability": 0.0,
           "short_forecast": "Sunny"
@@ -15754,25 +15754,15 @@
         "temperature_trend": "Warming",
         "temperature_change_f": 6.0,
         "barometric_trend": "Steady",
-        "pressure_change_inhg": 0.05,
+        "pressure_change_inhg": 0.04,
         "pressure_adjustment": 0.0,
         "pressure_station": "KJKL",
-        "pressure_observed_at": "2026-12-12T08:45:00+00:00",
+        "pressure_observed_at": "2026-12-12T09:25:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
-        "pressure_history_hours": 5.9,
+        "pressure_history_hours": 5.6,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 04:00 AM",
-          "start_time": "2026-12-12T04:00:00-05:00",
-          "is_daytime": false,
-          "temperature_f": 29.0,
-          "wind_mph": 1.0,
-          "wind_direction": "S",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
         {
           "name": "Sat 05:00 AM",
           "start_time": "2026-12-12T05:00:00-05:00",
@@ -15842,6 +15832,16 @@
           "wind_direction": "S",
           "precipitation_probability": 0.0,
           "short_forecast": "Sunny"
+        },
+        {
+          "name": "Sat 12:00 PM",
+          "start_time": "2026-12-12T12:00:00-05:00",
+          "is_daytime": true,
+          "temperature_f": 52.0,
+          "wind_mph": 3.0,
+          "wind_direction": "S",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Mostly Sunny"
         }
       ],
       "weather_location": {
@@ -15991,16 +15991,6 @@
       },
       "periods": [
         {
-          "name": "Sat 04:00 AM",
-          "start_time": "2026-12-12T04:00:00-05:00",
-          "is_daytime": false,
-          "temperature_f": 24.0,
-          "wind_mph": 3.0,
-          "wind_direction": "S",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Patchy Fog"
-        },
-        {
           "name": "Sat 05:00 AM",
           "start_time": "2026-12-12T05:00:00-05:00",
           "is_daytime": false,
@@ -16069,6 +16059,16 @@
           "wind_direction": "S",
           "precipitation_probability": 0.0,
           "short_forecast": "Sunny"
+        },
+        {
+          "name": "Sat 12:00 PM",
+          "start_time": "2026-12-12T12:00:00-05:00",
+          "is_daytime": true,
+          "temperature_f": 49.0,
+          "wind_mph": 3.0,
+          "wind_direction": "S",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Mostly Sunny"
         }
       ],
       "weather_location": {
@@ -16155,11 +16155,11 @@
     {
       "county_name": "Letcher",
       "score": {
-        "value": 5.7,
+        "value": 5.6,
         "label": "fair"
       },
       "inputs": {
-        "weather_score": 7.3,
+        "weather_score": 7.0,
         "season_phase_score": 7.0,
         "food_score": 4.6,
         "pressure_score": 1.7,
@@ -16191,26 +16191,16 @@
         "legal_light_basis": "First and last three NWS daylight hours",
         "temperature_trend": "Warming",
         "temperature_change_f": 6.3,
-        "barometric_trend": "Rising",
-        "pressure_change_inhg": 0.08,
-        "pressure_adjustment": 0.3,
+        "barometric_trend": "Steady",
+        "pressure_change_inhg": 0.06,
+        "pressure_adjustment": 0.0,
         "pressure_station": "KLNP",
-        "pressure_observed_at": "2026-12-12T08:15:00+00:00",
+        "pressure_observed_at": "2026-12-12T09:15:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
         "pressure_history_hours": 6.0,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 04:00 AM",
-          "start_time": "2026-12-12T04:00:00-05:00",
-          "is_daytime": false,
-          "temperature_f": 23.0,
-          "wind_mph": 2.0,
-          "wind_direction": "SSE",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Patchy Fog"
-        },
         {
           "name": "Sat 05:00 AM",
           "start_time": "2026-12-12T05:00:00-05:00",
@@ -16280,6 +16270,16 @@
           "wind_direction": "S",
           "precipitation_probability": 0.0,
           "short_forecast": "Sunny"
+        },
+        {
+          "name": "Sat 12:00 PM",
+          "start_time": "2026-12-12T12:00:00-05:00",
+          "is_daytime": true,
+          "temperature_f": 52.0,
+          "wind_mph": 3.0,
+          "wind_direction": "S",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Mostly Sunny"
         }
       ],
       "weather_location": {
@@ -16409,25 +16409,15 @@
         "temperature_trend": "Steady",
         "temperature_change_f": 4.8,
         "barometric_trend": "Steady",
-        "pressure_change_inhg": 0.04,
+        "pressure_change_inhg": 0.03,
         "pressure_adjustment": 0.0,
         "pressure_station": "KFGX",
-        "pressure_observed_at": "2026-12-12T08:15:00+00:00",
+        "pressure_observed_at": "2026-12-12T09:15:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
         "pressure_history_hours": 6.0,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 04:00 AM",
-          "start_time": "2026-12-12T04:00:00-05:00",
-          "is_daytime": false,
-          "temperature_f": 30.0,
-          "wind_mph": 3.0,
-          "wind_direction": "S",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
         {
           "name": "Sat 05:00 AM",
           "start_time": "2026-12-12T05:00:00-05:00",
@@ -16494,6 +16484,16 @@
           "is_daytime": true,
           "temperature_f": 47.0,
           "wind_mph": 6.0,
+          "wind_direction": "S",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Sunny"
+        },
+        {
+          "name": "Sat 12:00 PM",
+          "start_time": "2026-12-12T12:00:00-05:00",
+          "is_daytime": true,
+          "temperature_f": 52.0,
+          "wind_mph": 7.0,
           "wind_direction": "S",
           "precipitation_probability": 0.0,
           "short_forecast": "Sunny"
@@ -16646,16 +16646,6 @@
       },
       "periods": [
         {
-          "name": "Sat 04:00 AM",
-          "start_time": "2026-12-12T04:00:00-05:00",
-          "is_daytime": false,
-          "temperature_f": 34.0,
-          "wind_mph": 7.0,
-          "wind_direction": "S",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
-        {
           "name": "Sat 05:00 AM",
           "start_time": "2026-12-12T05:00:00-05:00",
           "is_daytime": false,
@@ -16724,6 +16714,16 @@
           "wind_direction": "S",
           "precipitation_probability": 0.0,
           "short_forecast": "Mostly Sunny"
+        },
+        {
+          "name": "Sat 12:00 PM",
+          "start_time": "2026-12-12T12:00:00-05:00",
+          "is_daytime": true,
+          "temperature_f": 51.0,
+          "wind_mph": 10.0,
+          "wind_direction": "S",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Partly Sunny"
         }
       ],
       "weather_location": {
@@ -16863,25 +16863,15 @@
         "temperature_trend": "Steady",
         "temperature_change_f": -1.3,
         "barometric_trend": "Steady",
-        "pressure_change_inhg": -0.0,
+        "pressure_change_inhg": 0.0,
         "pressure_adjustment": 0.0,
         "pressure_station": "KPAH",
-        "pressure_observed_at": "2026-12-12T08:05:00+00:00",
+        "pressure_observed_at": "2026-12-12T09:25:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
-        "pressure_history_hours": 5.2,
+        "pressure_history_hours": 5.6,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 03:00 AM",
-          "start_time": "2026-12-12T03:00:00-06:00",
-          "is_daytime": false,
-          "temperature_f": 41.0,
-          "wind_mph": 7.0,
-          "wind_direction": "S",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
         {
           "name": "Sat 04:00 AM",
           "start_time": "2026-12-12T04:00:00-06:00",
@@ -16951,6 +16941,16 @@
           "wind_direction": "S",
           "precipitation_probability": 1.0,
           "short_forecast": "Mostly Cloudy"
+        },
+        {
+          "name": "Sat 11:00 AM",
+          "start_time": "2026-12-12T11:00:00-06:00",
+          "is_daytime": true,
+          "temperature_f": 53.0,
+          "wind_mph": 13.0,
+          "wind_direction": "S",
+          "precipitation_probability": 2.0,
+          "short_forecast": "Partly Sunny"
         }
       ],
       "weather_location": {
@@ -17093,22 +17093,12 @@
         "pressure_change_inhg": 0.03,
         "pressure_adjustment": 0.0,
         "pressure_station": "KBWG",
-        "pressure_observed_at": "2026-12-12T08:45:00+00:00",
+        "pressure_observed_at": "2026-12-12T09:25:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
-        "pressure_history_hours": 5.9,
+        "pressure_history_hours": 5.6,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 03:00 AM",
-          "start_time": "2026-12-12T03:00:00-06:00",
-          "is_daytime": false,
-          "temperature_f": 38.0,
-          "wind_mph": 7.0,
-          "wind_direction": "S",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
         {
           "name": "Sat 04:00 AM",
           "start_time": "2026-12-12T04:00:00-06:00",
@@ -17174,6 +17164,16 @@
           "start_time": "2026-12-12T10:00:00-06:00",
           "is_daytime": true,
           "temperature_f": 48.0,
+          "wind_mph": 12.0,
+          "wind_direction": "S",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Partly Sunny"
+        },
+        {
+          "name": "Sat 11:00 AM",
+          "start_time": "2026-12-12T11:00:00-06:00",
+          "is_daytime": true,
+          "temperature_f": 51.0,
           "wind_mph": 12.0,
           "wind_direction": "S",
           "precipitation_probability": 0.0,
@@ -17317,25 +17317,15 @@
         "temperature_trend": "Steady",
         "temperature_change_f": -0.7,
         "barometric_trend": "Steady",
-        "pressure_change_inhg": -0.0,
+        "pressure_change_inhg": 0.0,
         "pressure_adjustment": 0.0,
         "pressure_station": "KPAH",
-        "pressure_observed_at": "2026-12-12T08:05:00+00:00",
+        "pressure_observed_at": "2026-12-12T09:25:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
-        "pressure_history_hours": 5.2,
+        "pressure_history_hours": 5.6,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 03:00 AM",
-          "start_time": "2026-12-12T03:00:00-06:00",
-          "is_daytime": false,
-          "temperature_f": 44.0,
-          "wind_mph": 8.0,
-          "wind_direction": "S",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
         {
           "name": "Sat 04:00 AM",
           "start_time": "2026-12-12T04:00:00-06:00",
@@ -17401,6 +17391,16 @@
           "start_time": "2026-12-12T10:00:00-06:00",
           "is_daytime": true,
           "temperature_f": 50.0,
+          "wind_mph": 10.0,
+          "wind_direction": "S",
+          "precipitation_probability": 1.0,
+          "short_forecast": "Mostly Cloudy"
+        },
+        {
+          "name": "Sat 11:00 AM",
+          "start_time": "2026-12-12T11:00:00-06:00",
+          "is_daytime": true,
+          "temperature_f": 52.0,
           "wind_mph": 10.0,
           "wind_direction": "S",
           "precipitation_probability": 1.0,
@@ -17544,25 +17544,15 @@
         "temperature_trend": "Steady",
         "temperature_change_f": -2.0,
         "barometric_trend": "Steady",
-        "pressure_change_inhg": -0.0,
+        "pressure_change_inhg": 0.0,
         "pressure_adjustment": 0.0,
         "pressure_station": "KPAH",
-        "pressure_observed_at": "2026-12-12T08:05:00+00:00",
+        "pressure_observed_at": "2026-12-12T09:25:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
-        "pressure_history_hours": 5.2,
+        "pressure_history_hours": 5.6,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 03:00 AM",
-          "start_time": "2026-12-12T03:00:00-06:00",
-          "is_daytime": false,
-          "temperature_f": 42.0,
-          "wind_mph": 9.0,
-          "wind_direction": "SSW",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
         {
           "name": "Sat 04:00 AM",
           "start_time": "2026-12-12T04:00:00-06:00",
@@ -17631,6 +17621,16 @@
           "wind_mph": 14.0,
           "wind_direction": "S",
           "precipitation_probability": 2.0,
+          "short_forecast": "Mostly Cloudy"
+        },
+        {
+          "name": "Sat 11:00 AM",
+          "start_time": "2026-12-12T11:00:00-06:00",
+          "is_daytime": true,
+          "temperature_f": 53.0,
+          "wind_mph": 14.0,
+          "wind_direction": "S",
+          "precipitation_probability": 3.0,
           "short_forecast": "Mostly Cloudy"
         }
       ],
@@ -17774,22 +17774,12 @@
         "pressure_change_inhg": 0.04,
         "pressure_adjustment": 0.0,
         "pressure_station": "KBYL",
-        "pressure_observed_at": "2026-12-12T08:15:00+00:00",
+        "pressure_observed_at": "2026-12-12T09:15:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
-        "pressure_history_hours": 5.7,
+        "pressure_history_hours": 6.0,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 04:00 AM",
-          "start_time": "2026-12-12T04:00:00-05:00",
-          "is_daytime": false,
-          "temperature_f": 35.0,
-          "wind_mph": 5.0,
-          "wind_direction": "S",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
         {
           "name": "Sat 05:00 AM",
           "start_time": "2026-12-12T05:00:00-05:00",
@@ -17859,6 +17849,16 @@
           "wind_direction": "S",
           "precipitation_probability": 0.0,
           "short_forecast": "Mostly Sunny"
+        },
+        {
+          "name": "Sat 12:00 PM",
+          "start_time": "2026-12-12T12:00:00-05:00",
+          "is_daytime": true,
+          "temperature_f": 52.0,
+          "wind_mph": 8.0,
+          "wind_direction": "S",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Partly Sunny"
         }
       ],
       "weather_location": {
@@ -17998,25 +17998,15 @@
         "temperature_trend": "Steady",
         "temperature_change_f": 0.8,
         "barometric_trend": "Steady",
-        "pressure_change_inhg": 0.01,
+        "pressure_change_inhg": 0.0,
         "pressure_adjustment": 0.0,
         "pressure_station": "KEHR",
-        "pressure_observed_at": "2026-12-12T08:45:00+00:00",
+        "pressure_observed_at": "2026-12-12T09:25:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
-        "pressure_history_hours": 5.8,
+        "pressure_history_hours": 5.6,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 03:00 AM",
-          "start_time": "2026-12-12T03:00:00-06:00",
-          "is_daytime": false,
-          "temperature_f": 39.0,
-          "wind_mph": 8.0,
-          "wind_direction": "S",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
         {
           "name": "Sat 04:00 AM",
           "start_time": "2026-12-12T04:00:00-06:00",
@@ -18083,6 +18073,16 @@
           "is_daytime": true,
           "temperature_f": 49.0,
           "wind_mph": 14.0,
+          "wind_direction": "S",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Mostly Cloudy"
+        },
+        {
+          "name": "Sat 11:00 AM",
+          "start_time": "2026-12-12T11:00:00-06:00",
+          "is_daytime": true,
+          "temperature_f": 52.0,
+          "wind_mph": 15.0,
           "wind_direction": "S",
           "precipitation_probability": 0.0,
           "short_forecast": "Mostly Cloudy"
@@ -18235,16 +18235,6 @@
       },
       "periods": [
         {
-          "name": "Sat 04:00 AM",
-          "start_time": "2026-12-12T04:00:00-05:00",
-          "is_daytime": false,
-          "temperature_f": 33.0,
-          "wind_mph": 6.0,
-          "wind_direction": "S",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
-        {
           "name": "Sat 05:00 AM",
           "start_time": "2026-12-12T05:00:00-05:00",
           "is_daytime": false,
@@ -18313,6 +18303,16 @@
           "wind_direction": "S",
           "precipitation_probability": 0.0,
           "short_forecast": "Sunny"
+        },
+        {
+          "name": "Sat 12:00 PM",
+          "start_time": "2026-12-12T12:00:00-05:00",
+          "is_daytime": true,
+          "temperature_f": 53.0,
+          "wind_mph": 9.0,
+          "wind_direction": "S",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Mostly Sunny"
         }
       ],
       "weather_location": {
@@ -18452,25 +18452,15 @@
         "temperature_trend": "Steady",
         "temperature_change_f": 4.5,
         "barometric_trend": "Steady",
-        "pressure_change_inhg": 0.05,
+        "pressure_change_inhg": 0.04,
         "pressure_adjustment": 0.0,
         "pressure_station": "KJKL",
-        "pressure_observed_at": "2026-12-12T08:45:00+00:00",
+        "pressure_observed_at": "2026-12-12T09:25:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
-        "pressure_history_hours": 5.9,
+        "pressure_history_hours": 5.6,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 04:00 AM",
-          "start_time": "2026-12-12T04:00:00-05:00",
-          "is_daytime": false,
-          "temperature_f": 23.0,
-          "wind_mph": 2.0,
-          "wind_direction": "SE",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
         {
           "name": "Sat 05:00 AM",
           "start_time": "2026-12-12T05:00:00-05:00",
@@ -18536,6 +18526,16 @@
           "start_time": "2026-12-12T11:00:00-05:00",
           "is_daytime": true,
           "temperature_f": 45.0,
+          "wind_mph": 3.0,
+          "wind_direction": "S",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Sunny"
+        },
+        {
+          "name": "Sat 12:00 PM",
+          "start_time": "2026-12-12T12:00:00-05:00",
+          "is_daytime": true,
+          "temperature_f": 51.0,
           "wind_mph": 3.0,
           "wind_direction": "S",
           "precipitation_probability": 0.0,
@@ -18679,25 +18679,15 @@
         "temperature_trend": "Steady",
         "temperature_change_f": 3.2,
         "barometric_trend": "Steady",
-        "pressure_change_inhg": 0.03,
+        "pressure_change_inhg": 0.04,
         "pressure_adjustment": 0.0,
         "pressure_station": "K6I2",
-        "pressure_observed_at": "2026-12-12T08:35:00+00:00",
+        "pressure_observed_at": "2026-12-12T09:15:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
         "pressure_history_hours": 6.0,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 04:00 AM",
-          "start_time": "2026-12-12T04:00:00-05:00",
-          "is_daytime": false,
-          "temperature_f": 35.0,
-          "wind_mph": 5.0,
-          "wind_direction": "S",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
         {
           "name": "Sat 05:00 AM",
           "start_time": "2026-12-12T05:00:00-05:00",
@@ -18767,6 +18757,16 @@
           "wind_direction": "S",
           "precipitation_probability": 0.0,
           "short_forecast": "Mostly Sunny"
+        },
+        {
+          "name": "Sat 12:00 PM",
+          "start_time": "2026-12-12T12:00:00-05:00",
+          "is_daytime": true,
+          "temperature_f": 53.0,
+          "wind_mph": 10.0,
+          "wind_direction": "S",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Partly Sunny"
         }
       ],
       "weather_location": {
@@ -18906,25 +18906,15 @@
         "temperature_trend": "Steady",
         "temperature_change_f": 0.0,
         "barometric_trend": "Steady",
-        "pressure_change_inhg": -0.0,
+        "pressure_change_inhg": 0.0,
         "pressure_adjustment": 0.0,
         "pressure_station": "KPAH",
-        "pressure_observed_at": "2026-12-12T08:05:00+00:00",
+        "pressure_observed_at": "2026-12-12T09:25:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
-        "pressure_history_hours": 5.2,
+        "pressure_history_hours": 5.6,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 03:00 AM",
-          "start_time": "2026-12-12T03:00:00-06:00",
-          "is_daytime": false,
-          "temperature_f": 41.0,
-          "wind_mph": 7.0,
-          "wind_direction": "S",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
         {
           "name": "Sat 04:00 AM",
           "start_time": "2026-12-12T04:00:00-06:00",
@@ -18990,6 +18980,16 @@
           "start_time": "2026-12-12T10:00:00-06:00",
           "is_daytime": true,
           "temperature_f": 50.0,
+          "wind_mph": 12.0,
+          "wind_direction": "S",
+          "precipitation_probability": 1.0,
+          "short_forecast": "Mostly Cloudy"
+        },
+        {
+          "name": "Sat 11:00 AM",
+          "start_time": "2026-12-12T11:00:00-06:00",
+          "is_daytime": true,
+          "temperature_f": 52.0,
           "wind_mph": 12.0,
           "wind_direction": "S",
           "precipitation_probability": 1.0,
@@ -19143,16 +19143,6 @@
       },
       "periods": [
         {
-          "name": "Sat 04:00 AM",
-          "start_time": "2026-12-12T04:00:00-05:00",
-          "is_daytime": false,
-          "temperature_f": 25.0,
-          "wind_mph": 2.0,
-          "wind_direction": "S",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
-        {
           "name": "Sat 05:00 AM",
           "start_time": "2026-12-12T05:00:00-05:00",
           "is_daytime": false,
@@ -19217,6 +19207,16 @@
           "start_time": "2026-12-12T11:00:00-05:00",
           "is_daytime": true,
           "temperature_f": 43.0,
+          "wind_mph": 3.0,
+          "wind_direction": "S",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Sunny"
+        },
+        {
+          "name": "Sat 12:00 PM",
+          "start_time": "2026-12-12T12:00:00-05:00",
+          "is_daytime": true,
+          "temperature_f": 51.0,
           "wind_mph": 3.0,
           "wind_direction": "S",
           "precipitation_probability": 0.0,
@@ -19350,25 +19350,15 @@
         "temperature_trend": "Steady",
         "temperature_change_f": 3.8,
         "barometric_trend": "Steady",
-        "pressure_change_inhg": 0.04,
+        "pressure_change_inhg": 0.03,
         "pressure_adjustment": 0.0,
         "pressure_station": "KFGX",
-        "pressure_observed_at": "2026-12-12T08:15:00+00:00",
+        "pressure_observed_at": "2026-12-12T09:15:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
         "pressure_history_hours": 6.0,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 04:00 AM",
-          "start_time": "2026-12-12T04:00:00-05:00",
-          "is_daytime": false,
-          "temperature_f": 31.0,
-          "wind_mph": 6.0,
-          "wind_direction": "S",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
         {
           "name": "Sat 05:00 AM",
           "start_time": "2026-12-12T05:00:00-05:00",
@@ -19436,6 +19426,16 @@
           "temperature_f": 47.0,
           "wind_mph": 10.0,
           "wind_direction": "S",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Sunny"
+        },
+        {
+          "name": "Sat 12:00 PM",
+          "start_time": "2026-12-12T12:00:00-05:00",
+          "is_daytime": true,
+          "temperature_f": 52.0,
+          "wind_mph": 12.0,
+          "wind_direction": "SW",
           "precipitation_probability": 0.0,
           "short_forecast": "Sunny"
         }
@@ -19580,22 +19580,12 @@
         "pressure_change_inhg": 0.04,
         "pressure_adjustment": 0.0,
         "pressure_station": "KEKX",
-        "pressure_observed_at": "2026-12-12T08:15:00+00:00",
+        "pressure_observed_at": "2026-12-12T09:15:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
         "pressure_history_hours": 6.0,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 04:00 AM",
-          "start_time": "2026-12-12T04:00:00-05:00",
-          "is_daytime": false,
-          "temperature_f": 34.0,
-          "wind_mph": 7.0,
-          "wind_direction": "S",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
         {
           "name": "Sat 05:00 AM",
           "start_time": "2026-12-12T05:00:00-05:00",
@@ -19662,6 +19652,16 @@
           "is_daytime": true,
           "temperature_f": 48.0,
           "wind_mph": 13.0,
+          "wind_direction": "S",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Partly Sunny"
+        },
+        {
+          "name": "Sat 12:00 PM",
+          "start_time": "2026-12-12T12:00:00-05:00",
+          "is_daytime": true,
+          "temperature_f": 51.0,
+          "wind_mph": 14.0,
           "wind_direction": "S",
           "precipitation_probability": 0.0,
           "short_forecast": "Partly Sunny"
@@ -19807,22 +19807,12 @@
         "pressure_change_inhg": 0.04,
         "pressure_adjustment": 0.0,
         "pressure_station": "KIOB",
-        "pressure_observed_at": "2026-12-12T08:15:00+00:00",
+        "pressure_observed_at": "2026-12-12T09:15:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
         "pressure_history_hours": 6.0,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 04:00 AM",
-          "start_time": "2026-12-12T04:00:00-05:00",
-          "is_daytime": false,
-          "temperature_f": 32.0,
-          "wind_mph": 3.0,
-          "wind_direction": "SSW",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
         {
           "name": "Sat 05:00 AM",
           "start_time": "2026-12-12T05:00:00-05:00",
@@ -19888,6 +19878,16 @@
           "start_time": "2026-12-12T11:00:00-05:00",
           "is_daytime": true,
           "temperature_f": 46.0,
+          "wind_mph": 5.0,
+          "wind_direction": "SSW",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Sunny"
+        },
+        {
+          "name": "Sat 12:00 PM",
+          "start_time": "2026-12-12T12:00:00-05:00",
+          "is_daytime": true,
+          "temperature_f": 51.0,
           "wind_mph": 5.0,
           "wind_direction": "SSW",
           "precipitation_probability": 0.0,
@@ -20041,16 +20041,6 @@
       },
       "periods": [
         {
-          "name": "Sat 04:00 AM",
-          "start_time": "2026-12-12T04:00:00-05:00",
-          "is_daytime": false,
-          "temperature_f": 34.0,
-          "wind_mph": 6.0,
-          "wind_direction": "S",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
-        {
           "name": "Sat 05:00 AM",
           "start_time": "2026-12-12T05:00:00-05:00",
           "is_daytime": false,
@@ -20119,6 +20109,16 @@
           "wind_direction": "S",
           "precipitation_probability": 0.0,
           "short_forecast": "Mostly Sunny"
+        },
+        {
+          "name": "Sat 12:00 PM",
+          "start_time": "2026-12-12T12:00:00-05:00",
+          "is_daytime": true,
+          "temperature_f": 53.0,
+          "wind_mph": 12.0,
+          "wind_direction": "S",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Partly Sunny"
         }
       ],
       "weather_location": {
@@ -20268,16 +20268,6 @@
       },
       "periods": [
         {
-          "name": "Sat 03:00 AM",
-          "start_time": "2026-12-12T03:00:00-06:00",
-          "is_daytime": false,
-          "temperature_f": 36.0,
-          "wind_mph": 5.0,
-          "wind_direction": "S",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
-        {
           "name": "Sat 04:00 AM",
           "start_time": "2026-12-12T04:00:00-06:00",
           "is_daytime": false,
@@ -20346,6 +20336,16 @@
           "wind_direction": "S",
           "precipitation_probability": 0.0,
           "short_forecast": "Mostly Sunny"
+        },
+        {
+          "name": "Sat 11:00 AM",
+          "start_time": "2026-12-12T11:00:00-06:00",
+          "is_daytime": true,
+          "temperature_f": 53.0,
+          "wind_mph": 10.0,
+          "wind_direction": "S",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Partly Sunny"
         }
       ],
       "weather_location": {
@@ -20495,16 +20495,6 @@
       },
       "periods": [
         {
-          "name": "Sat 03:00 AM",
-          "start_time": "2026-12-12T03:00:00-06:00",
-          "is_daytime": false,
-          "temperature_f": 37.0,
-          "wind_mph": 5.0,
-          "wind_direction": "S",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
-        {
           "name": "Sat 04:00 AM",
           "start_time": "2026-12-12T04:00:00-06:00",
           "is_daytime": false,
@@ -20570,6 +20560,16 @@
           "is_daytime": true,
           "temperature_f": 48.0,
           "wind_mph": 8.0,
+          "wind_direction": "S",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Partly Sunny"
+        },
+        {
+          "name": "Sat 11:00 AM",
+          "start_time": "2026-12-12T11:00:00-06:00",
+          "is_daytime": true,
+          "temperature_f": 51.0,
+          "wind_mph": 9.0,
           "wind_direction": "S",
           "precipitation_probability": 0.0,
           "short_forecast": "Partly Sunny"
@@ -20715,22 +20715,12 @@
         "pressure_change_inhg": 0.04,
         "pressure_adjustment": 0.0,
         "pressure_station": "KIOB",
-        "pressure_observed_at": "2026-12-12T08:15:00+00:00",
+        "pressure_observed_at": "2026-12-12T09:15:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
         "pressure_history_hours": 6.0,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 04:00 AM",
-          "start_time": "2026-12-12T04:00:00-05:00",
-          "is_daytime": false,
-          "temperature_f": 32.0,
-          "wind_mph": 2.0,
-          "wind_direction": "S",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
         {
           "name": "Sat 05:00 AM",
           "start_time": "2026-12-12T05:00:00-05:00",
@@ -20797,6 +20787,16 @@
           "is_daytime": true,
           "temperature_f": 48.0,
           "wind_mph": 6.0,
+          "wind_direction": "SSW",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Sunny"
+        },
+        {
+          "name": "Sat 12:00 PM",
+          "start_time": "2026-12-12T12:00:00-05:00",
+          "is_daytime": true,
+          "temperature_f": 52.0,
+          "wind_mph": 7.0,
           "wind_direction": "SSW",
           "precipitation_probability": 0.0,
           "short_forecast": "Sunny"
@@ -20939,25 +20939,15 @@
         "temperature_trend": "Steady",
         "temperature_change_f": 3.0,
         "barometric_trend": "Steady",
-        "pressure_change_inhg": 0.05,
+        "pressure_change_inhg": 0.04,
         "pressure_adjustment": 0.0,
         "pressure_station": "KJKL",
-        "pressure_observed_at": "2026-12-12T08:45:00+00:00",
+        "pressure_observed_at": "2026-12-12T09:25:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
-        "pressure_history_hours": 5.9,
+        "pressure_history_hours": 5.6,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 04:00 AM",
-          "start_time": "2026-12-12T04:00:00-05:00",
-          "is_daytime": false,
-          "temperature_f": 23.0,
-          "wind_mph": 2.0,
-          "wind_direction": "SE",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
         {
           "name": "Sat 05:00 AM",
           "start_time": "2026-12-12T05:00:00-05:00",
@@ -21025,6 +21015,16 @@
           "temperature_f": 44.0,
           "wind_mph": 5.0,
           "wind_direction": "S",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Sunny"
+        },
+        {
+          "name": "Sat 12:00 PM",
+          "start_time": "2026-12-12T12:00:00-05:00",
+          "is_daytime": true,
+          "temperature_f": 51.0,
+          "wind_mph": 5.0,
+          "wind_direction": "SSW",
           "precipitation_probability": 0.0,
           "short_forecast": "Sunny"
         }
@@ -21166,25 +21166,15 @@
         "temperature_trend": "Steady",
         "temperature_change_f": 1.5,
         "barometric_trend": "Steady",
-        "pressure_change_inhg": 0.01,
+        "pressure_change_inhg": 0.0,
         "pressure_adjustment": 0.0,
         "pressure_station": "KEHR",
-        "pressure_observed_at": "2026-12-12T08:45:00+00:00",
+        "pressure_observed_at": "2026-12-12T09:25:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
-        "pressure_history_hours": 5.8,
+        "pressure_history_hours": 5.6,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 03:00 AM",
-          "start_time": "2026-12-12T03:00:00-06:00",
-          "is_daytime": false,
-          "temperature_f": 39.0,
-          "wind_mph": 5.0,
-          "wind_direction": "ESE",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
         {
           "name": "Sat 04:00 AM",
           "start_time": "2026-12-12T04:00:00-06:00",
@@ -21251,6 +21241,16 @@
           "is_daytime": true,
           "temperature_f": 49.0,
           "wind_mph": 12.0,
+          "wind_direction": "S",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Mostly Cloudy"
+        },
+        {
+          "name": "Sat 11:00 AM",
+          "start_time": "2026-12-12T11:00:00-06:00",
+          "is_daytime": true,
+          "temperature_f": 52.0,
+          "wind_mph": 13.0,
           "wind_direction": "S",
           "precipitation_probability": 0.0,
           "short_forecast": "Mostly Cloudy"
@@ -21396,22 +21396,12 @@
         "pressure_change_inhg": 0.03,
         "pressure_adjustment": 0.0,
         "pressure_station": "KBRY",
-        "pressure_observed_at": "2026-12-12T08:15:00+00:00",
+        "pressure_observed_at": "2026-12-12T09:15:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
-        "pressure_history_hours": 5.7,
+        "pressure_history_hours": 6.0,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 04:00 AM",
-          "start_time": "2026-12-12T04:00:00-05:00",
-          "is_daytime": false,
-          "temperature_f": 36.0,
-          "wind_mph": 5.0,
-          "wind_direction": "S",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
         {
           "name": "Sat 05:00 AM",
           "start_time": "2026-12-12T05:00:00-05:00",
@@ -21481,6 +21471,16 @@
           "wind_direction": "S",
           "precipitation_probability": 0.0,
           "short_forecast": "Mostly Sunny"
+        },
+        {
+          "name": "Sat 12:00 PM",
+          "start_time": "2026-12-12T12:00:00-05:00",
+          "is_daytime": true,
+          "temperature_f": 52.0,
+          "wind_mph": 13.0,
+          "wind_direction": "S",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Partly Sunny"
         }
       ],
       "weather_location": {
@@ -21623,22 +21623,12 @@
         "pressure_change_inhg": 0.04,
         "pressure_adjustment": 0.0,
         "pressure_station": "KIOB",
-        "pressure_observed_at": "2026-12-12T08:15:00+00:00",
+        "pressure_observed_at": "2026-12-12T09:15:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
         "pressure_history_hours": 6.0,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 04:00 AM",
-          "start_time": "2026-12-12T04:00:00-05:00",
-          "is_daytime": false,
-          "temperature_f": 33.0,
-          "wind_mph": 6.0,
-          "wind_direction": "S",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
         {
           "name": "Sat 05:00 AM",
           "start_time": "2026-12-12T05:00:00-05:00",
@@ -21708,6 +21698,16 @@
           "wind_direction": "S",
           "precipitation_probability": 0.0,
           "short_forecast": "Sunny"
+        },
+        {
+          "name": "Sat 12:00 PM",
+          "start_time": "2026-12-12T12:00:00-05:00",
+          "is_daytime": true,
+          "temperature_f": 51.0,
+          "wind_mph": 10.0,
+          "wind_direction": "S",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Mostly Sunny"
         }
       ],
       "weather_location": {
@@ -21847,25 +21847,15 @@
         "temperature_trend": "Steady",
         "temperature_change_f": 1.5,
         "barometric_trend": "Steady",
-        "pressure_change_inhg": 0.03,
+        "pressure_change_inhg": 0.02,
         "pressure_adjustment": 0.0,
         "pressure_station": "KKY8",
-        "pressure_observed_at": "2026-12-12T08:15:00+00:00",
+        "pressure_observed_at": "2026-12-12T09:15:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
-        "pressure_history_hours": 5.7,
+        "pressure_history_hours": 6.0,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 03:00 AM",
-          "start_time": "2026-12-12T03:00:00-06:00",
-          "is_daytime": false,
-          "temperature_f": 37.0,
-          "wind_mph": 6.0,
-          "wind_direction": "S",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
         {
           "name": "Sat 04:00 AM",
           "start_time": "2026-12-12T04:00:00-06:00",
@@ -21932,6 +21922,16 @@
           "is_daytime": true,
           "temperature_f": 49.0,
           "wind_mph": 12.0,
+          "wind_direction": "S",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Mostly Cloudy"
+        },
+        {
+          "name": "Sat 11:00 AM",
+          "start_time": "2026-12-12T11:00:00-06:00",
+          "is_daytime": true,
+          "temperature_f": 52.0,
+          "wind_mph": 13.0,
           "wind_direction": "S",
           "precipitation_probability": 0.0,
           "short_forecast": "Mostly Cloudy"
@@ -22077,22 +22077,12 @@
         "pressure_change_inhg": 0.03,
         "pressure_adjustment": 0.0,
         "pressure_station": "KJVY",
-        "pressure_observed_at": "2026-12-12T08:15:00+00:00",
+        "pressure_observed_at": "2026-12-12T09:15:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
-        "pressure_history_hours": 5.7,
+        "pressure_history_hours": 6.0,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 04:00 AM",
-          "start_time": "2026-12-12T04:00:00-05:00",
-          "is_daytime": false,
-          "temperature_f": 36.0,
-          "wind_mph": 9.0,
-          "wind_direction": "S",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
         {
           "name": "Sat 05:00 AM",
           "start_time": "2026-12-12T05:00:00-05:00",
@@ -22162,6 +22152,16 @@
           "wind_direction": "S",
           "precipitation_probability": 0.0,
           "short_forecast": "Mostly Sunny"
+        },
+        {
+          "name": "Sat 12:00 PM",
+          "start_time": "2026-12-12T12:00:00-05:00",
+          "is_daytime": true,
+          "temperature_f": 51.0,
+          "wind_mph": 14.0,
+          "wind_direction": "S",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Partly Sunny"
         }
       ],
       "weather_location": {
@@ -22304,22 +22304,12 @@
         "pressure_change_inhg": 0.03,
         "pressure_adjustment": 0.0,
         "pressure_station": "KLEX",
-        "pressure_observed_at": "2026-12-12T08:45:00+00:00",
+        "pressure_observed_at": "2026-12-12T09:25:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
-        "pressure_history_hours": 5.8,
+        "pressure_history_hours": 5.6,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 04:00 AM",
-          "start_time": "2026-12-12T04:00:00-05:00",
-          "is_daytime": false,
-          "temperature_f": 35.0,
-          "wind_mph": 7.0,
-          "wind_direction": "S",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
         {
           "name": "Sat 05:00 AM",
           "start_time": "2026-12-12T05:00:00-05:00",
@@ -22389,6 +22379,16 @@
           "wind_direction": "S",
           "precipitation_probability": 0.0,
           "short_forecast": "Sunny"
+        },
+        {
+          "name": "Sat 12:00 PM",
+          "start_time": "2026-12-12T12:00:00-05:00",
+          "is_daytime": true,
+          "temperature_f": 51.0,
+          "wind_mph": 12.0,
+          "wind_direction": "S",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Mostly Sunny"
         }
       ],
       "weather_location": {
@@ -22528,25 +22528,15 @@
         "temperature_trend": "Warming",
         "temperature_change_f": 6.3,
         "barometric_trend": "Steady",
-        "pressure_change_inhg": 0.05,
+        "pressure_change_inhg": 0.04,
         "pressure_adjustment": 0.0,
         "pressure_station": "KJKL",
-        "pressure_observed_at": "2026-12-12T08:45:00+00:00",
+        "pressure_observed_at": "2026-12-12T09:25:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
-        "pressure_history_hours": 5.9,
+        "pressure_history_hours": 5.6,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 04:00 AM",
-          "start_time": "2026-12-12T04:00:00-05:00",
-          "is_daytime": false,
-          "temperature_f": 24.0,
-          "wind_mph": 1.0,
-          "wind_direction": "S",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Patchy Fog"
-        },
         {
           "name": "Sat 05:00 AM",
           "start_time": "2026-12-12T05:00:00-05:00",
@@ -22616,6 +22606,16 @@
           "wind_direction": "S",
           "precipitation_probability": 0.0,
           "short_forecast": "Sunny"
+        },
+        {
+          "name": "Sat 12:00 PM",
+          "start_time": "2026-12-12T12:00:00-05:00",
+          "is_daytime": true,
+          "temperature_f": 51.0,
+          "wind_mph": 3.0,
+          "wind_direction": "S",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Mostly Sunny"
         }
       ],
       "weather_location": {
@@ -22758,22 +22758,12 @@
         "pressure_change_inhg": 0.02,
         "pressure_adjustment": 0.0,
         "pressure_station": "KI69",
-        "pressure_observed_at": "2026-12-12T08:36:00+00:00",
+        "pressure_observed_at": "2026-12-12T09:16:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
         "pressure_history_hours": 6.0,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 04:00 AM",
-          "start_time": "2026-12-12T04:00:00-05:00",
-          "is_daytime": false,
-          "temperature_f": 33.0,
-          "wind_mph": 5.0,
-          "wind_direction": "S",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
         {
           "name": "Sat 05:00 AM",
           "start_time": "2026-12-12T05:00:00-05:00",
@@ -22839,6 +22829,16 @@
           "start_time": "2026-12-12T11:00:00-05:00",
           "is_daytime": true,
           "temperature_f": 48.0,
+          "wind_mph": 10.0,
+          "wind_direction": "S",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Sunny"
+        },
+        {
+          "name": "Sat 12:00 PM",
+          "start_time": "2026-12-12T12:00:00-05:00",
+          "is_daytime": true,
+          "temperature_f": 52.0,
           "wind_mph": 10.0,
           "wind_direction": "S",
           "precipitation_probability": 0.0,
@@ -22982,25 +22982,15 @@
         "temperature_trend": "Warming",
         "temperature_change_f": 6.5,
         "barometric_trend": "Steady",
-        "pressure_change_inhg": 0.05,
+        "pressure_change_inhg": 0.04,
         "pressure_adjustment": 0.0,
         "pressure_station": "KJKL",
-        "pressure_observed_at": "2026-12-12T08:45:00+00:00",
+        "pressure_observed_at": "2026-12-12T09:25:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
-        "pressure_history_hours": 5.9,
+        "pressure_history_hours": 5.6,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 04:00 AM",
-          "start_time": "2026-12-12T04:00:00-05:00",
-          "is_daytime": false,
-          "temperature_f": 32.0,
-          "wind_mph": 2.0,
-          "wind_direction": "SSE",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
         {
           "name": "Sat 05:00 AM",
           "start_time": "2026-12-12T05:00:00-05:00",
@@ -23070,6 +23060,16 @@
           "wind_direction": "S",
           "precipitation_probability": 0.0,
           "short_forecast": "Sunny"
+        },
+        {
+          "name": "Sat 12:00 PM",
+          "start_time": "2026-12-12T12:00:00-05:00",
+          "is_daytime": true,
+          "temperature_f": 53.0,
+          "wind_mph": 5.0,
+          "wind_direction": "S",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Mostly Sunny"
         }
       ],
       "weather_location": {
@@ -23209,16 +23209,6 @@
       },
       "periods": [
         {
-          "name": "Sat 04:00 AM",
-          "start_time": "2026-12-12T04:00:00-05:00",
-          "is_daytime": false,
-          "temperature_f": 26.0,
-          "wind_mph": 5.0,
-          "wind_direction": "SSE",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
-        {
           "name": "Sat 05:00 AM",
           "start_time": "2026-12-12T05:00:00-05:00",
           "is_daytime": false,
@@ -23285,6 +23275,16 @@
           "temperature_f": 41.0,
           "wind_mph": 5.0,
           "wind_direction": "SSE",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Sunny"
+        },
+        {
+          "name": "Sat 12:00 PM",
+          "start_time": "2026-12-12T12:00:00-05:00",
+          "is_daytime": true,
+          "temperature_f": 48.0,
+          "wind_mph": 5.0,
+          "wind_direction": "S",
           "precipitation_probability": 0.0,
           "short_forecast": "Sunny"
         }
@@ -23424,22 +23424,12 @@
         "pressure_change_inhg": 0.04,
         "pressure_adjustment": 0.0,
         "pressure_station": "KIOB",
-        "pressure_observed_at": "2026-12-12T08:15:00+00:00",
+        "pressure_observed_at": "2026-12-12T09:15:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
         "pressure_history_hours": 6.0,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 04:00 AM",
-          "start_time": "2026-12-12T04:00:00-05:00",
-          "is_daytime": false,
-          "temperature_f": 34.0,
-          "wind_mph": 2.0,
-          "wind_direction": "S",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
         {
           "name": "Sat 05:00 AM",
           "start_time": "2026-12-12T05:00:00-05:00",
@@ -23509,6 +23499,16 @@
           "wind_direction": "S",
           "precipitation_probability": 0.0,
           "short_forecast": "Sunny"
+        },
+        {
+          "name": "Sat 12:00 PM",
+          "start_time": "2026-12-12T12:00:00-05:00",
+          "is_daytime": true,
+          "temperature_f": 52.0,
+          "wind_mph": 3.0,
+          "wind_direction": "S",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Mostly Sunny"
         }
       ],
       "weather_location": {
@@ -23658,16 +23658,6 @@
       },
       "periods": [
         {
-          "name": "Sat 04:00 AM",
-          "start_time": "2026-12-12T04:00:00-05:00",
-          "is_daytime": false,
-          "temperature_f": 29.0,
-          "wind_mph": 2.0,
-          "wind_direction": "SE",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
-        {
           "name": "Sat 05:00 AM",
           "start_time": "2026-12-12T05:00:00-05:00",
           "is_daytime": false,
@@ -23736,6 +23726,16 @@
           "wind_direction": "S",
           "precipitation_probability": 0.0,
           "short_forecast": "Mostly Sunny"
+        },
+        {
+          "name": "Sat 12:00 PM",
+          "start_time": "2026-12-12T12:00:00-05:00",
+          "is_daytime": true,
+          "temperature_f": 51.0,
+          "wind_mph": 8.0,
+          "wind_direction": "S",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Partly Sunny"
         }
       ],
       "weather_location": {
@@ -23875,25 +23875,15 @@
         "temperature_trend": "Steady",
         "temperature_change_f": 3.3,
         "barometric_trend": "Steady",
-        "pressure_change_inhg": 0.04,
+        "pressure_change_inhg": 0.03,
         "pressure_adjustment": 0.0,
         "pressure_station": "KFGX",
-        "pressure_observed_at": "2026-12-12T08:15:00+00:00",
+        "pressure_observed_at": "2026-12-12T09:15:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
         "pressure_history_hours": 6.0,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 04:00 AM",
-          "start_time": "2026-12-12T04:00:00-05:00",
-          "is_daytime": false,
-          "temperature_f": 33.0,
-          "wind_mph": 6.0,
-          "wind_direction": "S",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
         {
           "name": "Sat 05:00 AM",
           "start_time": "2026-12-12T05:00:00-05:00",
@@ -23963,6 +23953,16 @@
           "wind_direction": "S",
           "precipitation_probability": 0.0,
           "short_forecast": "Sunny"
+        },
+        {
+          "name": "Sat 12:00 PM",
+          "start_time": "2026-12-12T12:00:00-05:00",
+          "is_daytime": true,
+          "temperature_f": 52.0,
+          "wind_mph": 10.0,
+          "wind_direction": "S",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Mostly Sunny"
         }
       ],
       "weather_location": {
@@ -24105,22 +24105,12 @@
         "pressure_change_inhg": 0.04,
         "pressure_adjustment": 0.0,
         "pressure_station": "KLOZ",
-        "pressure_observed_at": "2026-12-12T08:45:00+00:00",
+        "pressure_observed_at": "2026-12-12T09:25:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
-        "pressure_history_hours": 5.9,
+        "pressure_history_hours": 5.6,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 04:00 AM",
-          "start_time": "2026-12-12T04:00:00-05:00",
-          "is_daytime": false,
-          "temperature_f": 32.0,
-          "wind_mph": 5.0,
-          "wind_direction": "S",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
         {
           "name": "Sat 05:00 AM",
           "start_time": "2026-12-12T05:00:00-05:00",
@@ -24190,6 +24180,16 @@
           "wind_direction": "S",
           "precipitation_probability": 0.0,
           "short_forecast": "Sunny"
+        },
+        {
+          "name": "Sat 12:00 PM",
+          "start_time": "2026-12-12T12:00:00-05:00",
+          "is_daytime": true,
+          "temperature_f": 52.0,
+          "wind_mph": 8.0,
+          "wind_direction": "S",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Mostly Sunny"
         }
       ],
       "weather_location": {
@@ -24329,25 +24329,15 @@
         "temperature_trend": "Warming",
         "temperature_change_f": 6.8,
         "barometric_trend": "Steady",
-        "pressure_change_inhg": 0.04,
+        "pressure_change_inhg": 0.03,
         "pressure_adjustment": 0.0,
         "pressure_station": "KFGX",
-        "pressure_observed_at": "2026-12-12T08:15:00+00:00",
+        "pressure_observed_at": "2026-12-12T09:15:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
         "pressure_history_hours": 6.0,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 04:00 AM",
-          "start_time": "2026-12-12T04:00:00-05:00",
-          "is_daytime": false,
-          "temperature_f": 25.0,
-          "wind_mph": 2.0,
-          "wind_direction": "S",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
         {
           "name": "Sat 05:00 AM",
           "start_time": "2026-12-12T05:00:00-05:00",
@@ -24415,6 +24405,16 @@
           "temperature_f": 45.0,
           "wind_mph": 5.0,
           "wind_direction": "S",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Sunny"
+        },
+        {
+          "name": "Sat 12:00 PM",
+          "start_time": "2026-12-12T12:00:00-05:00",
+          "is_daytime": true,
+          "temperature_f": 50.0,
+          "wind_mph": 6.0,
+          "wind_direction": "SSW",
           "precipitation_probability": 0.0,
           "short_forecast": "Sunny"
         }
@@ -24559,22 +24559,12 @@
         "pressure_change_inhg": 0.04,
         "pressure_adjustment": 0.0,
         "pressure_station": "KEKQ",
-        "pressure_observed_at": "2026-12-12T07:56:00+00:00",
+        "pressure_observed_at": "2026-12-12T08:56:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
         "pressure_history_hours": 6.0,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 03:00 AM",
-          "start_time": "2026-12-12T03:00:00-06:00",
-          "is_daytime": false,
-          "temperature_f": 34.0,
-          "wind_mph": 3.0,
-          "wind_direction": "S",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
         {
           "name": "Sat 04:00 AM",
           "start_time": "2026-12-12T04:00:00-06:00",
@@ -24644,6 +24634,16 @@
           "wind_direction": "S",
           "precipitation_probability": 0.0,
           "short_forecast": "Mostly Sunny"
+        },
+        {
+          "name": "Sat 11:00 AM",
+          "start_time": "2026-12-12T11:00:00-06:00",
+          "is_daytime": true,
+          "temperature_f": 54.0,
+          "wind_mph": 8.0,
+          "wind_direction": "S",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Partly Sunny"
         }
       ],
       "weather_location": {
@@ -24783,25 +24783,15 @@
         "temperature_trend": "Steady",
         "temperature_change_f": 2.2,
         "barometric_trend": "Steady",
-        "pressure_change_inhg": 0.04,
+        "pressure_change_inhg": 0.03,
         "pressure_adjustment": 0.0,
         "pressure_station": "K27K",
-        "pressure_observed_at": "2026-12-12T08:15:00+00:00",
+        "pressure_observed_at": "2026-12-12T09:15:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
-        "pressure_history_hours": 5.7,
+        "pressure_history_hours": 6.0,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 04:00 AM",
-          "start_time": "2026-12-12T04:00:00-05:00",
-          "is_daytime": false,
-          "temperature_f": 34.0,
-          "wind_mph": 7.0,
-          "wind_direction": "S",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
         {
           "name": "Sat 05:00 AM",
           "start_time": "2026-12-12T05:00:00-05:00",
@@ -24871,6 +24861,16 @@
           "wind_direction": "S",
           "precipitation_probability": 0.0,
           "short_forecast": "Sunny"
+        },
+        {
+          "name": "Sat 12:00 PM",
+          "start_time": "2026-12-12T12:00:00-05:00",
+          "is_daytime": true,
+          "temperature_f": 52.0,
+          "wind_mph": 13.0,
+          "wind_direction": "S",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Mostly Sunny"
         }
       ],
       "weather_location": {
@@ -25010,25 +25010,15 @@
         "temperature_trend": "Steady",
         "temperature_change_f": 2.5,
         "barometric_trend": "Steady",
-        "pressure_change_inhg": 0.03,
+        "pressure_change_inhg": 0.02,
         "pressure_adjustment": 0.0,
         "pressure_station": "KLOU",
-        "pressure_observed_at": "2026-12-12T08:45:00+00:00",
+        "pressure_observed_at": "2026-12-12T09:25:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
-        "pressure_history_hours": 5.9,
+        "pressure_history_hours": 5.6,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 04:00 AM",
-          "start_time": "2026-12-12T04:00:00-05:00",
-          "is_daytime": false,
-          "temperature_f": 35.0,
-          "wind_mph": 7.0,
-          "wind_direction": "S",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
         {
           "name": "Sat 05:00 AM",
           "start_time": "2026-12-12T05:00:00-05:00",
@@ -25098,6 +25088,16 @@
           "wind_direction": "S",
           "precipitation_probability": 0.0,
           "short_forecast": "Mostly Sunny"
+        },
+        {
+          "name": "Sat 12:00 PM",
+          "start_time": "2026-12-12T12:00:00-05:00",
+          "is_daytime": true,
+          "temperature_f": 50.0,
+          "wind_mph": 14.0,
+          "wind_direction": "S",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Partly Sunny"
         }
       ],
       "weather_location": {
@@ -25240,22 +25240,12 @@
         "pressure_change_inhg": 0.03,
         "pressure_adjustment": 0.0,
         "pressure_station": "KBWG",
-        "pressure_observed_at": "2026-12-12T08:45:00+00:00",
+        "pressure_observed_at": "2026-12-12T09:25:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
-        "pressure_history_hours": 5.9,
+        "pressure_history_hours": 5.6,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 03:00 AM",
-          "start_time": "2026-12-12T03:00:00-06:00",
-          "is_daytime": false,
-          "temperature_f": 37.0,
-          "wind_mph": 8.0,
-          "wind_direction": "S",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
         {
           "name": "Sat 04:00 AM",
           "start_time": "2026-12-12T04:00:00-06:00",
@@ -25325,6 +25315,16 @@
           "wind_direction": "S",
           "precipitation_probability": 0.0,
           "short_forecast": "Mostly Cloudy"
+        },
+        {
+          "name": "Sat 11:00 AM",
+          "start_time": "2026-12-12T11:00:00-06:00",
+          "is_daytime": true,
+          "temperature_f": 51.0,
+          "wind_mph": 15.0,
+          "wind_direction": "S",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Partly Sunny"
         }
       ],
       "weather_location": {
@@ -25467,22 +25467,12 @@
         "pressure_change_inhg": 0.03,
         "pressure_adjustment": 0.0,
         "pressure_station": "KBRY",
-        "pressure_observed_at": "2026-12-12T08:15:00+00:00",
+        "pressure_observed_at": "2026-12-12T09:15:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
-        "pressure_history_hours": 5.7,
+        "pressure_history_hours": 6.0,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 04:00 AM",
-          "start_time": "2026-12-12T04:00:00-05:00",
-          "is_daytime": false,
-          "temperature_f": 34.0,
-          "wind_mph": 7.0,
-          "wind_direction": "S",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
         {
           "name": "Sat 05:00 AM",
           "start_time": "2026-12-12T05:00:00-05:00",
@@ -25552,6 +25542,16 @@
           "wind_direction": "S",
           "precipitation_probability": 0.0,
           "short_forecast": "Mostly Sunny"
+        },
+        {
+          "name": "Sat 12:00 PM",
+          "start_time": "2026-12-12T12:00:00-05:00",
+          "is_daytime": true,
+          "temperature_f": 51.0,
+          "wind_mph": 13.0,
+          "wind_direction": "S",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Partly Sunny"
         }
       ],
       "weather_location": {
@@ -25691,25 +25691,15 @@
         "temperature_trend": "Steady",
         "temperature_change_f": 3.5,
         "barometric_trend": "Steady",
-        "pressure_change_inhg": 0.01,
+        "pressure_change_inhg": 0.04,
         "pressure_adjustment": 0.0,
-        "pressure_station": "KAAS",
-        "pressure_observed_at": "2026-12-12T06:15:00+00:00",
+        "pressure_station": "K6I2",
+        "pressure_observed_at": "2026-12-12T09:15:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
         "pressure_history_hours": 6.0,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 04:00 AM",
-          "start_time": "2026-12-12T04:00:00-05:00",
-          "is_daytime": false,
-          "temperature_f": 35.0,
-          "wind_mph": 5.0,
-          "wind_direction": "S",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
         {
           "name": "Sat 05:00 AM",
           "start_time": "2026-12-12T05:00:00-05:00",
@@ -25775,6 +25765,16 @@
           "start_time": "2026-12-12T11:00:00-05:00",
           "is_daytime": true,
           "temperature_f": 48.0,
+          "wind_mph": 9.0,
+          "wind_direction": "S",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Partly Sunny"
+        },
+        {
+          "name": "Sat 12:00 PM",
+          "start_time": "2026-12-12T12:00:00-05:00",
+          "is_daytime": true,
+          "temperature_f": 51.0,
           "wind_mph": 9.0,
           "wind_direction": "S",
           "precipitation_probability": 0.0,
@@ -25921,22 +25921,12 @@
         "pressure_change_inhg": 0.03,
         "pressure_adjustment": 0.0,
         "pressure_station": "KBNA",
-        "pressure_observed_at": "2026-12-12T08:45:00+00:00",
+        "pressure_observed_at": "2026-12-12T09:25:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
-        "pressure_history_hours": 5.9,
+        "pressure_history_hours": 5.6,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 03:00 AM",
-          "start_time": "2026-12-12T03:00:00-06:00",
-          "is_daytime": false,
-          "temperature_f": 39.0,
-          "wind_mph": 7.0,
-          "wind_direction": "S",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
         {
           "name": "Sat 04:00 AM",
           "start_time": "2026-12-12T04:00:00-06:00",
@@ -26006,6 +25996,16 @@
           "wind_direction": "S",
           "precipitation_probability": 0.0,
           "short_forecast": "Partly Sunny"
+        },
+        {
+          "name": "Sat 11:00 AM",
+          "start_time": "2026-12-12T11:00:00-06:00",
+          "is_daytime": true,
+          "temperature_f": 51.0,
+          "wind_mph": 13.0,
+          "wind_direction": "S",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Mostly Cloudy"
         }
       ],
       "weather_location": {
@@ -26145,25 +26145,15 @@
         "temperature_trend": "Steady",
         "temperature_change_f": 0.8,
         "barometric_trend": "Steady",
-        "pressure_change_inhg": -0.0,
+        "pressure_change_inhg": 0.0,
         "pressure_adjustment": 0.0,
         "pressure_station": "KPAH",
-        "pressure_observed_at": "2026-12-12T08:05:00+00:00",
+        "pressure_observed_at": "2026-12-12T09:25:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
-        "pressure_history_hours": 5.2,
+        "pressure_history_hours": 5.6,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 03:00 AM",
-          "start_time": "2026-12-12T03:00:00-06:00",
-          "is_daytime": false,
-          "temperature_f": 41.0,
-          "wind_mph": 8.0,
-          "wind_direction": "S",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
         {
           "name": "Sat 04:00 AM",
           "start_time": "2026-12-12T04:00:00-06:00",
@@ -26232,6 +26222,16 @@
           "wind_mph": 10.0,
           "wind_direction": "S",
           "precipitation_probability": 0.0,
+          "short_forecast": "Mostly Cloudy"
+        },
+        {
+          "name": "Sat 11:00 AM",
+          "start_time": "2026-12-12T11:00:00-06:00",
+          "is_daytime": true,
+          "temperature_f": 53.0,
+          "wind_mph": 12.0,
+          "wind_direction": "S",
+          "precipitation_probability": 1.0,
           "short_forecast": "Mostly Cloudy"
         }
       ],
@@ -26372,25 +26372,15 @@
         "temperature_trend": "Steady",
         "temperature_change_f": 2.2,
         "barometric_trend": "Steady",
-        "pressure_change_inhg": 0.01,
+        "pressure_change_inhg": 0.02,
         "pressure_adjustment": 0.0,
         "pressure_station": "KIMS",
-        "pressure_observed_at": "2026-12-12T08:35:00+00:00",
+        "pressure_observed_at": "2026-12-12T09:15:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
         "pressure_history_hours": 6.0,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 04:00 AM",
-          "start_time": "2026-12-12T04:00:00-05:00",
-          "is_daytime": false,
-          "temperature_f": 35.0,
-          "wind_mph": 8.0,
-          "wind_direction": "S",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
         {
           "name": "Sat 05:00 AM",
           "start_time": "2026-12-12T05:00:00-05:00",
@@ -26460,6 +26450,16 @@
           "wind_direction": "S",
           "precipitation_probability": 0.0,
           "short_forecast": "Sunny"
+        },
+        {
+          "name": "Sat 12:00 PM",
+          "start_time": "2026-12-12T12:00:00-05:00",
+          "is_daytime": true,
+          "temperature_f": 50.0,
+          "wind_mph": 13.0,
+          "wind_direction": "S",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Mostly Sunny"
         }
       ],
       "weather_location": {
@@ -26599,25 +26599,15 @@
         "temperature_trend": "Steady",
         "temperature_change_f": -1.3,
         "barometric_trend": "Steady",
-        "pressure_change_inhg": 0.01,
+        "pressure_change_inhg": 0.0,
         "pressure_adjustment": 0.0,
         "pressure_station": "KEHR",
-        "pressure_observed_at": "2026-12-12T08:45:00+00:00",
+        "pressure_observed_at": "2026-12-12T09:25:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
-        "pressure_history_hours": 5.8,
+        "pressure_history_hours": 5.6,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 03:00 AM",
-          "start_time": "2026-12-12T03:00:00-06:00",
-          "is_daytime": false,
-          "temperature_f": 40.0,
-          "wind_mph": 9.0,
-          "wind_direction": "S",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
         {
           "name": "Sat 04:00 AM",
           "start_time": "2026-12-12T04:00:00-06:00",
@@ -26684,6 +26674,16 @@
           "is_daytime": true,
           "temperature_f": 49.0,
           "wind_mph": 14.0,
+          "wind_direction": "S",
+          "precipitation_probability": 1.0,
+          "short_forecast": "Mostly Cloudy"
+        },
+        {
+          "name": "Sat 11:00 AM",
+          "start_time": "2026-12-12T11:00:00-06:00",
+          "is_daytime": true,
+          "temperature_f": 52.0,
+          "wind_mph": 15.0,
           "wind_direction": "S",
           "precipitation_probability": 1.0,
           "short_forecast": "Mostly Cloudy"
@@ -26829,22 +26829,12 @@
         "pressure_change_inhg": 0.03,
         "pressure_adjustment": 0.0,
         "pressure_station": "KBWG",
-        "pressure_observed_at": "2026-12-12T08:45:00+00:00",
+        "pressure_observed_at": "2026-12-12T09:25:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
-        "pressure_history_hours": 5.9,
+        "pressure_history_hours": 5.6,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 03:00 AM",
-          "start_time": "2026-12-12T03:00:00-06:00",
-          "is_daytime": false,
-          "temperature_f": 35.0,
-          "wind_mph": 5.0,
-          "wind_direction": "S",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
         {
           "name": "Sat 04:00 AM",
           "start_time": "2026-12-12T04:00:00-06:00",
@@ -26911,6 +26901,16 @@
           "is_daytime": true,
           "temperature_f": 48.0,
           "wind_mph": 10.0,
+          "wind_direction": "S",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Partly Sunny"
+        },
+        {
+          "name": "Sat 11:00 AM",
+          "start_time": "2026-12-12T11:00:00-06:00",
+          "is_daytime": true,
+          "temperature_f": 51.0,
+          "wind_mph": 12.0,
           "wind_direction": "S",
           "precipitation_probability": 0.0,
           "short_forecast": "Partly Sunny"
@@ -27053,25 +27053,15 @@
         "temperature_trend": "Steady",
         "temperature_change_f": 2.3,
         "barometric_trend": "Steady",
-        "pressure_change_inhg": 0.03,
+        "pressure_change_inhg": 0.04,
         "pressure_adjustment": 0.0,
         "pressure_station": "K6I2",
-        "pressure_observed_at": "2026-12-12T08:35:00+00:00",
+        "pressure_observed_at": "2026-12-12T09:15:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
         "pressure_history_hours": 6.0,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 04:00 AM",
-          "start_time": "2026-12-12T04:00:00-05:00",
-          "is_daytime": false,
-          "temperature_f": 36.0,
-          "wind_mph": 7.0,
-          "wind_direction": "S",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
         {
           "name": "Sat 05:00 AM",
           "start_time": "2026-12-12T05:00:00-05:00",
@@ -27141,6 +27131,16 @@
           "wind_direction": "S",
           "precipitation_probability": 0.0,
           "short_forecast": "Mostly Sunny"
+        },
+        {
+          "name": "Sat 12:00 PM",
+          "start_time": "2026-12-12T12:00:00-05:00",
+          "is_daytime": true,
+          "temperature_f": 53.0,
+          "wind_mph": 13.0,
+          "wind_direction": "S",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Partly Sunny"
         }
       ],
       "weather_location": {
@@ -27283,22 +27283,12 @@
         "pressure_change_inhg": 0.04,
         "pressure_adjustment": 0.0,
         "pressure_station": "KEKQ",
-        "pressure_observed_at": "2026-12-12T07:56:00+00:00",
+        "pressure_observed_at": "2026-12-12T08:56:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
         "pressure_history_hours": 6.0,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 04:00 AM",
-          "start_time": "2026-12-12T04:00:00-05:00",
-          "is_daytime": false,
-          "temperature_f": 34.0,
-          "wind_mph": 3.0,
-          "wind_direction": "ESE",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
         {
           "name": "Sat 05:00 AM",
           "start_time": "2026-12-12T05:00:00-05:00",
@@ -27368,6 +27358,16 @@
           "wind_direction": "S",
           "precipitation_probability": 0.0,
           "short_forecast": "Mostly Sunny"
+        },
+        {
+          "name": "Sat 12:00 PM",
+          "start_time": "2026-12-12T12:00:00-05:00",
+          "is_daytime": true,
+          "temperature_f": 53.0,
+          "wind_mph": 8.0,
+          "wind_direction": "S",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Partly Sunny"
         }
       ],
       "weather_location": {
@@ -27507,25 +27507,15 @@
         "temperature_trend": "Steady",
         "temperature_change_f": -0.7,
         "barometric_trend": "Steady",
-        "pressure_change_inhg": 0.01,
+        "pressure_change_inhg": 0.0,
         "pressure_adjustment": 0.0,
         "pressure_station": "KEHR",
-        "pressure_observed_at": "2026-12-12T08:45:00+00:00",
+        "pressure_observed_at": "2026-12-12T09:25:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
-        "pressure_history_hours": 5.8,
+        "pressure_history_hours": 5.6,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 03:00 AM",
-          "start_time": "2026-12-12T03:00:00-06:00",
-          "is_daytime": false,
-          "temperature_f": 40.0,
-          "wind_mph": 9.0,
-          "wind_direction": "S",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
         {
           "name": "Sat 04:00 AM",
           "start_time": "2026-12-12T04:00:00-06:00",
@@ -27594,6 +27584,16 @@
           "wind_mph": 14.0,
           "wind_direction": "S",
           "precipitation_probability": 0.0,
+          "short_forecast": "Mostly Cloudy"
+        },
+        {
+          "name": "Sat 11:00 AM",
+          "start_time": "2026-12-12T11:00:00-06:00",
+          "is_daytime": true,
+          "temperature_f": 52.0,
+          "wind_mph": 14.0,
+          "wind_direction": "S",
+          "precipitation_probability": 1.0,
           "short_forecast": "Mostly Cloudy"
         }
       ],
@@ -27737,22 +27737,12 @@
         "pressure_change_inhg": 0.04,
         "pressure_adjustment": 0.0,
         "pressure_station": "KBYL",
-        "pressure_observed_at": "2026-12-12T08:15:00+00:00",
+        "pressure_observed_at": "2026-12-12T09:15:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
-        "pressure_history_hours": 5.7,
+        "pressure_history_hours": 6.0,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 04:00 AM",
-          "start_time": "2026-12-12T04:00:00-05:00",
-          "is_daytime": false,
-          "temperature_f": 27.0,
-          "wind_mph": 3.0,
-          "wind_direction": "SSE",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
         {
           "name": "Sat 05:00 AM",
           "start_time": "2026-12-12T05:00:00-05:00",
@@ -27822,6 +27812,16 @@
           "wind_direction": "S",
           "precipitation_probability": 0.0,
           "short_forecast": "Mostly Sunny"
+        },
+        {
+          "name": "Sat 12:00 PM",
+          "start_time": "2026-12-12T12:00:00-05:00",
+          "is_daytime": true,
+          "temperature_f": 49.0,
+          "wind_mph": 7.0,
+          "wind_direction": "S",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Partly Sunny"
         }
       ],
       "weather_location": {
@@ -27961,25 +27961,15 @@
         "temperature_trend": "Steady",
         "temperature_change_f": 3.7,
         "barometric_trend": "Steady",
-        "pressure_change_inhg": 0.05,
+        "pressure_change_inhg": 0.04,
         "pressure_adjustment": 0.0,
         "pressure_station": "KJKL",
-        "pressure_observed_at": "2026-12-12T08:45:00+00:00",
+        "pressure_observed_at": "2026-12-12T09:25:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
-        "pressure_history_hours": 5.9,
+        "pressure_history_hours": 5.6,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 04:00 AM",
-          "start_time": "2026-12-12T04:00:00-05:00",
-          "is_daytime": false,
-          "temperature_f": 26.0,
-          "wind_mph": 2.0,
-          "wind_direction": "S",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
         {
           "name": "Sat 05:00 AM",
           "start_time": "2026-12-12T05:00:00-05:00",
@@ -28046,6 +28036,16 @@
           "is_daytime": true,
           "temperature_f": 44.0,
           "wind_mph": 3.0,
+          "wind_direction": "S",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Sunny"
+        },
+        {
+          "name": "Sat 12:00 PM",
+          "start_time": "2026-12-12T12:00:00-05:00",
+          "is_daytime": true,
+          "temperature_f": 51.0,
+          "wind_mph": 5.0,
           "wind_direction": "S",
           "precipitation_probability": 0.0,
           "short_forecast": "Sunny"
@@ -28186,22 +28186,12 @@
         "pressure_change_inhg": 0.03,
         "pressure_adjustment": 0.0,
         "pressure_station": "KLEX",
-        "pressure_observed_at": "2026-12-12T08:45:00+00:00",
+        "pressure_observed_at": "2026-12-12T09:25:00+00:00",
         "pressure_basis": "Nearby NWS station observations",
-        "pressure_history_hours": 5.8,
+        "pressure_history_hours": 5.6,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
       "periods": [
-        {
-          "name": "Sat 04:00 AM",
-          "start_time": "2026-12-12T04:00:00-05:00",
-          "is_daytime": false,
-          "temperature_f": 35.0,
-          "wind_mph": 8.0,
-          "wind_direction": "S",
-          "precipitation_probability": 0.0,
-          "short_forecast": "Clear"
-        },
         {
           "name": "Sat 05:00 AM",
           "start_time": "2026-12-12T05:00:00-05:00",
@@ -28271,6 +28261,16 @@
           "wind_direction": "S",
           "precipitation_probability": 0.0,
           "short_forecast": "Mostly Sunny"
+        },
+        {
+          "name": "Sat 12:00 PM",
+          "start_time": "2026-12-12T12:00:00-05:00",
+          "is_daytime": true,
+          "temperature_f": 53.0,
+          "wind_mph": 13.0,
+          "wind_direction": "S",
+          "precipitation_probability": 0.0,
+          "short_forecast": "Partly Sunny"
         }
       ],
       "weather_location": {
