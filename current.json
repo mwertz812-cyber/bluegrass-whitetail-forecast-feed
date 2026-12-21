@@ -1,6 +1,6 @@
 {
   "schema_version": "1.5.0",
-  "generated_at": "2026-12-21T18:36:05.507724+00:00",
+  "generated_at": "2026-12-21T18:41:25.871443+00:00",
   "valid_until": "2026-12-22T09:00:00+00:00",
   "data_status": {
     "county_weather": {
@@ -10,7 +10,7 @@
     "weather": "current",
     "barometric_pressure": "current",
     "harvest": "current",
-    "harvest_retrieved_at": "2026-12-21T18:36:05.508453+00:00",
+    "harvest_retrieved_at": "2026-12-21T18:41:25.872085+00:00",
     "harvest_statewide_total": 155640,
     "harvest_comparison_date": "2026-12-20",
     "mast": "current-season-survey",
@@ -216,7 +216,7 @@
           "is_daytime": true,
           "temperature_f": 59.0,
           "wind_mph": 6.0,
-          "wind_direction": "SSW",
+          "wind_direction": "S",
           "precipitation_probability": 0.0,
           "short_forecast": "Sunny"
         },
@@ -244,27 +244,27 @@
           "name": "Tuesday Night",
           "start_time": "2026-12-22T18:00:00-06:00",
           "is_daytime": false,
-          "temperature_f": 52.7,
-          "wind_mph": 12.2,
+          "temperature_f": 53.0,
+          "wind_mph": 12.0,
           "wind_direction": "SSE",
-          "precipitation_probability": 98.3,
+          "precipitation_probability": 97.0,
           "short_forecast": "Showers And Thunderstorms"
         },
         {
           "name": "Wednesday",
           "start_time": "2026-12-23T06:00:00-06:00",
           "is_daytime": true,
-          "temperature_f": 66.3,
-          "wind_mph": 15.3,
+          "temperature_f": 66.7,
+          "wind_mph": 15.5,
           "wind_direction": "S",
-          "precipitation_probability": 92.7,
+          "precipitation_probability": 95.3,
           "short_forecast": "Showers And Thunderstorms"
         },
         {
           "name": "Wednesday Night",
           "start_time": "2026-12-23T18:00:00-06:00",
           "is_daytime": false,
-          "temperature_f": 26.0,
+          "temperature_f": 25.7,
           "wind_mph": 14.0,
           "wind_direction": "WSW",
           "precipitation_probability": 20.7,
@@ -275,9 +275,9 @@
           "start_time": "2026-12-24T06:00:00-06:00",
           "is_daytime": true,
           "temperature_f": 37.7,
-          "wind_mph": 12.0,
+          "wind_mph": 11.8,
           "wind_direction": "WSW",
-          "precipitation_probability": 1.0,
+          "precipitation_probability": 0.3,
           "short_forecast": "Partly Sunny"
         },
         {
@@ -285,7 +285,7 @@
           "start_time": "2026-12-24T18:00:00-06:00",
           "is_daytime": false,
           "temperature_f": 24.7,
-          "wind_mph": 8.2,
+          "wind_mph": 7.5,
           "wind_direction": "WSW",
           "precipitation_probability": 0.0,
           "short_forecast": "Partly Cloudy"
@@ -442,11 +442,11 @@
       "tactic": "Cover bedding-to-food travel routes; cooling should support earlier movement. Prioritize dependable food near thermal cover and the lowest-pressure access. Confirm legal hours and fresh sign locally. West survey: white oak good, red oak poor. Scout producing white oaks for fresh feeding sign. If sign is absent, check remaining mast, green browse or verified crop edges close to secure cover. Abundant acorns can spread deer through timber; limited mast does not guarantee daylight movement.",
       "periods": [
         {
-          "name": "Today",
-          "start_time": "2026-12-21T11:00:00-06:00",
+          "name": "This Afternoon",
+          "start_time": "2026-12-21T12:00:00-06:00",
           "is_daytime": true,
-          "temperature_f": 57.3,
-          "wind_mph": 5.7,
+          "temperature_f": 57.7,
+          "wind_mph": 6.0,
           "wind_direction": "S",
           "precipitation_probability": 0.0,
           "short_forecast": "Sunny"
@@ -465,8 +465,8 @@
           "name": "Tuesday",
           "start_time": "2026-12-22T06:00:00-06:00",
           "is_daytime": true,
-          "temperature_f": 62.7,
-          "wind_mph": 9.2,
+          "temperature_f": 63.0,
+          "wind_mph": 9.8,
           "wind_direction": "S",
           "precipitation_probability": 1.7,
           "short_forecast": "Sunny"
@@ -475,8 +475,8 @@
           "name": "Tuesday Night",
           "start_time": "2026-12-22T18:00:00-06:00",
           "is_daytime": false,
-          "temperature_f": 51.3,
-          "wind_mph": 13.0,
+          "temperature_f": 51.7,
+          "wind_mph": 12.8,
           "wind_direction": "SE",
           "precipitation_probability": 100.0,
           "short_forecast": "Rain Showers"
@@ -485,7 +485,7 @@
           "name": "Wednesday",
           "start_time": "2026-12-23T06:00:00-06:00",
           "is_daytime": true,
-          "temperature_f": 66.0,
+          "temperature_f": 66.7,
           "wind_mph": 16.3,
           "wind_direction": "S",
           "precipitation_probability": 99.0,
@@ -495,31 +495,31 @@
           "name": "Wednesday Night",
           "start_time": "2026-12-23T18:00:00-06:00",
           "is_daytime": false,
-          "temperature_f": 28.3,
-          "wind_mph": 16.3,
+          "temperature_f": 28.0,
+          "wind_mph": 16.0,
           "wind_direction": "SW",
-          "precipitation_probability": 63.3,
-          "short_forecast": "Scattered Rain Showers then Isolated Snow Showers"
+          "precipitation_probability": 68.7,
+          "short_forecast": "Chance Rain Showers then Slight Chance Snow Showers"
         },
         {
           "name": "Thursday",
           "start_time": "2026-12-24T06:00:00-06:00",
           "is_daytime": true,
           "temperature_f": 36.0,
-          "wind_mph": 13.2,
+          "wind_mph": 13.7,
           "wind_direction": "W",
-          "precipitation_probability": 5.7,
+          "precipitation_probability": 4.7,
           "short_forecast": "Partly Sunny"
         },
         {
           "name": "Thursday Night",
           "start_time": "2026-12-24T18:00:00-06:00",
           "is_daytime": false,
-          "temperature_f": 25.7,
-          "wind_mph": 9.7,
+          "temperature_f": 25.3,
+          "wind_mph": 9.3,
           "wind_direction": "SW",
           "precipitation_probability": 3.3,
-          "short_forecast": "Partly Cloudy"
+          "short_forecast": "Mostly Cloudy"
         }
       ],
       "sample_points": [
@@ -674,7 +674,7 @@
       "periods": [
         {
           "name": "This Afternoon",
-          "start_time": "2026-12-21T12:00:00-05:00",
+          "start_time": "2026-12-21T13:00:00-05:00",
           "is_daytime": true,
           "temperature_f": 55.3,
           "wind_mph": 3.8,
@@ -869,7 +869,7 @@
       "weather_context": {
         "legal_light_basis": "First and last three NWS daylight hours",
         "temperature_trend": "Steady",
-        "temperature_change_f": -3.9,
+        "temperature_change_f": -4.2,
         "barometric_trend": "Steady",
         "pressure_change_inhg": 0.04,
         "pressure_adjustment": 0.0,
@@ -890,25 +890,25 @@
           "start_time": "2026-12-21T14:00:00-05:00",
           "is_daytime": true,
           "temperature_f": 52.3,
-          "wind_mph": 4.3,
-          "wind_direction": "SW",
-          "precipitation_probability": 1.0,
+          "wind_mph": 3.0,
+          "wind_direction": "WSW",
+          "precipitation_probability": 0.3,
           "short_forecast": "Sunny"
         },
         "reasons": [
           "52.3\u00b0F average: cool feeding-to-bedding conditions",
-          "4.3 mph wind: manageable scent planning; confirm direction on site"
+          "3 mph wind: manageable scent planning; confirm direction on site"
         ],
         "basis": "Full forecast hours between local sunrise and sunset; confirm local legal hunting hours"
       },
       "tactic": "Cover bedding-to-food travel routes; cooling should support earlier movement. Prioritize dependable food near thermal cover and the lowest-pressure access. Confirm legal hours and fresh sign locally. East survey: white oak average, red oak failure. Scout producing white oaks for fresh feeding sign. If sign is absent, check remaining mast, green browse or verified crop edges close to secure cover. Abundant acorns can spread deer through timber; limited mast does not guarantee daylight movement.",
       "periods": [
         {
-          "name": "Today",
-          "start_time": "2026-12-21T08:00:00-05:00",
+          "name": "This Afternoon",
+          "start_time": "2026-12-21T13:00:00-05:00",
           "is_daytime": true,
           "temperature_f": 54.3,
-          "wind_mph": 2.3,
+          "wind_mph": 2.7,
           "wind_direction": "SW",
           "precipitation_probability": 0.3,
           "short_forecast": "Sunny"
@@ -917,18 +917,18 @@
           "name": "Tonight",
           "start_time": "2026-12-21T18:00:00-05:00",
           "is_daytime": false,
-          "temperature_f": 26.7,
+          "temperature_f": 27.0,
           "wind_mph": 1.3,
-          "wind_direction": "SE",
-          "precipitation_probability": 1.0,
+          "wind_direction": "SSE",
+          "precipitation_probability": 0.7,
           "short_forecast": "Partly Cloudy"
         },
         {
           "name": "Tuesday",
           "start_time": "2026-12-22T06:00:00-05:00",
           "is_daytime": true,
-          "temperature_f": 62.0,
-          "wind_mph": 3.7,
+          "temperature_f": 62.3,
+          "wind_mph": 3.3,
           "wind_direction": "S",
           "precipitation_probability": 0.0,
           "short_forecast": "Sunny"
@@ -940,15 +940,15 @@
           "temperature_f": 41.3,
           "wind_mph": 5.2,
           "wind_direction": "SE",
-          "precipitation_probability": 88.3,
-          "short_forecast": "Mostly Cloudy then Light Rain"
+          "precipitation_probability": 84.3,
+          "short_forecast": "Partly Cloudy then Light Rain"
         },
         {
           "name": "Wednesday",
           "start_time": "2026-12-23T06:00:00-05:00",
           "is_daytime": true,
-          "temperature_f": 65.7,
-          "wind_mph": 10.3,
+          "temperature_f": 66.0,
+          "wind_mph": 10.8,
           "wind_direction": "SE",
           "precipitation_probability": 99.0,
           "short_forecast": "Light Rain"
@@ -960,27 +960,27 @@
           "temperature_f": 34.7,
           "wind_mph": 11.2,
           "wind_direction": "SSW",
-          "precipitation_probability": 95.7,
+          "precipitation_probability": 96.0,
           "short_forecast": "Light Rain"
         },
         {
           "name": "Thursday",
           "start_time": "2026-12-24T06:00:00-05:00",
           "is_daytime": true,
-          "temperature_f": 38.3,
-          "wind_mph": 11.8,
+          "temperature_f": 37.7,
+          "wind_mph": 11.5,
           "wind_direction": "WSW",
-          "precipitation_probability": 45.0,
-          "short_forecast": "Chance Light Rain then Partly Sunny"
+          "precipitation_probability": 46.7,
+          "short_forecast": "Chance Snow Showers"
         },
         {
           "name": "Thursday Night",
           "start_time": "2026-12-24T18:00:00-05:00",
           "is_daytime": false,
-          "temperature_f": 25.7,
-          "wind_mph": 10.2,
+          "temperature_f": 26.3,
+          "wind_mph": 10.3,
           "wind_direction": "WSW",
-          "precipitation_probability": 3.0,
+          "precipitation_probability": 3.3,
           "short_forecast": "Mostly Cloudy"
         }
       ],
@@ -1100,7 +1100,7 @@
       "weather_context": {
         "legal_light_basis": "First and last three NWS daylight hours",
         "temperature_trend": "Cooling",
-        "temperature_change_f": -6.6,
+        "temperature_change_f": -7.3,
         "barometric_trend": "Steady",
         "pressure_change_inhg": -0.02,
         "pressure_adjustment": 0.0,
@@ -1110,24 +1110,24 @@
         "pressure_history_hours": 3.0,
         "pressure_note": "Observed six-hour NWS station trend; small supporting adjustment only because barometric research is mixed."
       },
-      "best_window": "Monday Afternoon",
+      "best_window": "Tuesday Morning",
       "best_window_detail": {
-        "label": "Monday Afternoon",
-        "start_time": "2026-12-21T14:00:00-05:00",
-        "end_time": "2026-12-21T17:00:00-05:00",
+        "label": "Tuesday Morning",
+        "start_time": "2026-12-22T08:00:00-05:00",
+        "end_time": "2026-12-22T11:00:00-05:00",
         "timezone": "County local time",
         "weather": {
           "name": "Selected hunt window",
-          "start_time": "2026-12-21T14:00:00-05:00",
+          "start_time": "2026-12-22T08:00:00-05:00",
           "is_daytime": true,
-          "temperature_f": 55.0,
+          "temperature_f": 40.3,
           "wind_mph": 4.3,
-          "wind_direction": "SW",
+          "wind_direction": "SSE",
           "precipitation_probability": 0.0,
           "short_forecast": "Sunny"
         },
         "reasons": [
-          "55\u00b0F average: cool feeding-to-bedding conditions",
+          "40.3\u00b0F average: cool feeding-to-bedding conditions",
           "4.3 mph wind: manageable scent planning; confirm direction on site"
         ],
         "basis": "Full forecast hours between local sunrise and sunset; confirm local legal hunting hours"
@@ -1136,7 +1136,7 @@
       "periods": [
         {
           "name": "This Afternoon",
-          "start_time": "2026-12-21T12:00:00-05:00",
+          "start_time": "2026-12-21T13:00:00-05:00",
           "is_daytime": true,
           "temperature_f": 56.7,
           "wind_mph": 3.2,
@@ -1148,7 +1148,7 @@
           "name": "Tonight",
           "start_time": "2026-12-21T18:00:00-05:00",
           "is_daytime": false,
-          "temperature_f": 31.3,
+          "temperature_f": 31.7,
           "wind_mph": 2.0,
           "wind_direction": "SSE",
           "precipitation_probability": 0.0,
@@ -1158,7 +1158,7 @@
           "name": "Tuesday",
           "start_time": "2026-12-22T06:00:00-05:00",
           "is_daytime": true,
-          "temperature_f": 63.0,
+          "temperature_f": 63.3,
           "wind_mph": 4.5,
           "wind_direction": "SSE",
           "precipitation_probability": 0.0,
@@ -1168,8 +1168,8 @@
           "name": "Tuesday Night",
           "start_time": "2026-12-22T18:00:00-05:00",
           "is_daytime": false,
-          "temperature_f": 44.7,
-          "wind_mph": 8.2,
+          "temperature_f": 45.3,
+          "wind_mph": 8.0,
           "wind_direction": "SSE",
           "precipitation_probability": 90.3,
           "short_forecast": "Light Rain"
@@ -1178,8 +1178,8 @@
           "name": "Wednesday",
           "start_time": "2026-12-23T06:00:00-05:00",
           "is_daytime": true,
-          "temperature_f": 66.7,
-          "wind_mph": 13.3,
+          "temperature_f": 67.0,
+          "wind_mph": 14.0,
           "wind_direction": "SSE",
           "precipitation_probability": 98.0,
           "short_forecast": "Light Rain"
@@ -1189,29 +1189,29 @@
           "start_time": "2026-12-23T18:00:00-05:00",
           "is_daytime": false,
           "temperature_f": 33.3,
-          "wind_mph": 13.2,
+          "wind_mph": 13.7,
           "wind_direction": "SSW",
-          "precipitation_probability": 93.7,
+          "precipitation_probability": 94.0,
           "short_forecast": "Light Rain"
         },
         {
           "name": "Thursday",
           "start_time": "2026-12-24T06:00:00-05:00",
           "is_daytime": true,
-          "temperature_f": 37.0,
-          "wind_mph": 12.5,
+          "temperature_f": 36.7,
+          "wind_mph": 12.7,
           "wind_direction": "WSW",
-          "precipitation_probability": 40.3,
+          "precipitation_probability": 43.3,
           "short_forecast": "Chance Light Rain then Partly Sunny"
         },
         {
           "name": "Thursday Night",
           "start_time": "2026-12-24T18:00:00-05:00",
           "is_daytime": false,
-          "temperature_f": 25.0,
-          "wind_mph": 10.5,
+          "temperature_f": 25.3,
+          "wind_mph": 11.0,
           "wind_direction": "WSW",
-          "precipitation_probability": 6.3,
+          "precipitation_probability": 4.3,
           "short_forecast": "Mostly Cloudy"
         }
       ],
